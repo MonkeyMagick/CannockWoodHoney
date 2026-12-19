@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hive Dashboard · Cannock Wood Honey</title>
+  <meta name="description" content="Hive telemetry and bee-house weather for Cannock Wood Honey, Cannock Wood, Staffordshire.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon fill='%231F3528' points='16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23E0A43B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --linen: #FAF6EE;
+      --cream: #F3EBDD;
+      --forest: #1F3528;
+      --forest-deep: #16261C;
+      --amber: #C8831A;
+      --gold: #E0A43B;
+      --ink: #1E1D1A;
+      --ink-soft: #4A463E;
+      --rule: rgba(31, 53, 40, 0.14);
+      --card: #FFFCF6;
+      --shadow: 0 10px 30px rgba(31, 53, 40, 0.08);
+      --serif: "Fraunces", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 88% 0%, rgba(224, 164, 59, 0.12), transparent 26%),
+        linear-gradient(180deg, var(--linen), var(--cream));
+      font-family: var(--sans);
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 0.75rem; top: 0.75rem; background: var(--forest); color: var(--linen); padding: 0.5rem 0.8rem; z-index: 20; }
+    .wrap { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(250, 246, 238, 0.92);
+      border-bottom: 1px solid var(--rule);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; min-height: 4.3rem;
+    }
+    .wordmark { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; color: var(--forest); }
+    .wordmark strong { font-family: var(--serif); font-size: 1.15rem; }
+    .wordmark span { display: block; font-size: 0.76rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 999px; padding: 0.65rem 1.05rem;
+      background: var(--forest); color: var(--linen); text-decoration: none; font-weight: 700;
+    }
+    .btn:hover { background: var(--forest-deep); color: var(--linen); }
+    main { padding: 1.8rem 0 2.6rem; }
+    h1, h2, h3 { font-family: var(--serif); color: var(--forest); margin: 0 0 0.55rem; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); }
+    h2 { font-size: 1.55rem; }
+    .kicker { color: var(--amber); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.76rem; margin: 0 0 0.4rem; }
+    .muted { color: var(--ink-soft); }
+    .top-row, .hive-tabs, .toggles, .stat-grid, .weather-grid {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+    }
+    .top-row { justify-content: space-between; align-items: start; margin-bottom: 1.1rem; }
+    .badge {
+      display: inline-flex; background: #F4E2B8; color: #6A4A10;
+      border-radius: 999px; padding: 0.22rem 0.7rem; font-size: 0.78rem; font-weight: 700;
+    }
+    .hive-tabs button, .toggles button {
+      border: 1px solid var(--rule); background: var(--card); color: var(--forest);
+      border-radius: 999px; padding: 0.4rem 0.8rem; font: inherit; font-weight: 700; cursor: pointer;
+    }
+    .hive-tabs button[aria-pressed="true"], .toggles button[aria-pressed="true"] {
+      background: var(--forest); color: var(--linen);
+    }
+    .stat-grid, .weather-grid { display: grid; gap: 0.8rem; margin: 1rem 0 1.3rem; }
+    .stat-grid { grid-template-columns: repeat(5, 1fr); }
+    .weather-grid { grid-template-columns: repeat(6, 1fr); }
+    .card {
+      background: var(--card); border: 1px solid var(--rule); border-radius: 1.05rem;
+      padding: 1rem 1.05rem; box-shadow: var(--shadow);
+    }
+    .stat-label { font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+    .stat-value { font-family: var(--serif); font-size: 1.55rem; color: var(--forest); margin-top: 0.2rem; }
+    .status {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      border-radius: 999px; padding: 0.25rem 0.7rem; font-weight: 700; font-size: 0.88rem;
+      background: #E7EFE4; color: var(--forest);
+    }
+    .status.elevated { background: #F4E2B8; color: #6A4A10; }
+    .status.foraging { background: #F7E7C4; color: #7A5410; }
+    .chart-card { margin-bottom: 1rem; }
+    .chart-head { display: flex; justify-content: space-between; gap: 0.8rem; align-items: start; flex-wrap: wrap; margin-bottom: 0.6rem; }
+    canvas { width: 100%; height: 320px; display: block; background: #FBF7F0; border-radius: 0.8rem; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.55rem; font-size: 0.9rem; }
+    .legend span::before {
+      content: ""; display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%;
+      margin-right: 0.35rem; background: var(--swatch, var(--forest));
+    }
+    .tooltip {
+      position: fixed; pointer-events: none; background: var(--forest); color: var(--linen);
+      padding: 0.4rem 0.55rem; border-radius: 0.45rem; font-size: 0.82rem; display: none; z-index: 30;
+    }
+    .error { color: #8A4B2F; }
+    footer { background: var(--forest); color: #E8E0D2; padding: 1.4rem 0; }
+    footer a { color: var(--gold); }
+    @media (max-width: 900px) {
+      .stat-grid { grid-template-columns: repeat(3, 1fr); }
+      .weather-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .stat-grid, .weather-grid { grid-template-columns: 1fr 1fr; }
+      canvas { height: 260px; }
+      .header-inner { align-items: flex-start; padding: 0.7rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true">
+          <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="#1F3528"/>
+          <circle cx="19" cy="19" r="6.2" fill="#E0A43B"/>
+        </svg>
+        <div>
+          <strong>Cannock Wood Honey</strong>
+          <span>Hive Dashboard</span>
+        </div>
+      </a>
+      <a class="btn" href="index.html">Back to the landing page</a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="top-row">
+      <div>
+        <p class="kicker">Cannock Wood Bee House</p>
+        <h1>Hive telemetry</h1>
+        <p class="muted" id="page-meta">Loading bee-house readings…</p>
+      </div>
+      <span class="badge" id="sample-badge">Sample / Synthetic Data</span>
+    </div>
+
+    <div class="hive-tabs" id="hive-tabs" role="tablist" aria-label="Choose a hive"></div>
+
+    <div class="stat-grid">
+      <article class="card"><div class="stat-label">Hive temperature</div><div class="stat-value" id="stat-temp">—</div></article>
+      <article class="card"><div class="stat-label">Sound level</div><div class="stat-value" id="stat-sound">—</div></article>
+      <article class="card"><div class="stat-label">Buzz frequency</div><div class="stat-value" id="stat-hz">—</div></article>
+      <article class="card"><div class="stat-label">Activity</div><div class="stat-value" id="stat-activity">—</div></article>
+      <article class="card"><div class="stat-label">Hive weight</div><div class="stat-value" id="stat-weight">—</div></article>
+    </div>
+    <p><span class="status" id="hive-status">Calm Cluster</span> <span class="muted" id="hive-note"></span></p>
+
+    <section class="card chart-card">
+      <div class="chart-head">
+        <div>
+          <h2>15-minute chart</h2>
+          <p class="muted" style="margin:0;">Last 24 hours at 15-minute ticks. Toggle a series to keep the chart readable.</p>
+        </div>
+        <div class="toggles" id="toggle-15">
+          <button type="button" data-series="temp" aria-pressed="true">Temperature</button>
+          <button type="button" data-series="sound" aria-pressed="true">Sound</button>
+          <button type="button" data-series="activity" aria-pressed="true">Activity</button>
+        </div>
+      </div>
+      <canvas id="chart-15" width="1000" height="320" aria-label="15-minute hive temperature, sound and activity chart"></canvas>
+      <div class="legend">
+        <span style="--swatch:#C8831A">Hive temperature °C</span>
+        <span style="--swatch:#1F3528">Sound dB</span>
+        <span style="--swatch:#7A8F62">Activity level</span>
+      </div>
+    </section>
+
+    <section class="card chart-card">
+      <div class="chart-head">
+        <div>
+          <h2>Daily chart</h2>
+          <p class="muted" style="margin:0;">Daily summaries for the last three weeks: average hive temperature, sound and activity.</p>
+        </div>
+        <div class="toggles" id="toggle-daily">
+          <button type="button" data-series="temp" aria-pressed="true">Temperature</button>
+          <button type="button" data-series="sound" aria-pressed="true">Sound</button>
+          <button type="button" data-series="activity" aria-pressed="true">Activity</button>
+        </div>
+      </div>
+      <canvas id="chart-daily" width="1000" height="320" aria-label="Daily hive temperature, sound and activity chart"></canvas>
+      <div class="legend">
+        <span style="--swatch:#C8831A">Average hive temperature °C</span>
+        <span style="--swatch:#1F3528">Average sound dB</span>
+        <span style="--swatch:#7A8F62">Average activity</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Bee-house weather summary</h2>
+      <p class="muted" id="weather-meta">Latest outdoor readings from the garden station.</p>
+      <div class="weather-grid">
+        <article class="card"><div class="stat-label">Outdoor</div><div class="stat-value" id="wx-temp">—</div></article>
+        <article class="card"><div class="stat-label">Humidity</div><div class="stat-value" id="wx-hum">—</div></article>
+        <article class="card"><div class="stat-label">Pressure</div><div class="stat-value" id="wx-press">—</div></article>
+        <article class="card"><div class="stat-label">Wind</div><div class="stat-value" id="wx-wind">—</div></article>
+        <article class="card"><div class="stat-label">Rain now</div><div class="stat-value" id="wx-rain">—</div></article>
+        <article class="card"><div class="stat-label">Bee-house air</div><div class="stat-value" id="wx-house">—</div></article>
+      </div>
+    </section>
+  </main>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <footer>
+    <div class="wrap">© Cannock Wood Honey 2027 · Cannock Wood, Staffordshire, England · <a href="index.html">Landing page</a></div>
+  </footer>
+
+  <script>
+    const state = {
+      data: null,
+      hiveId: null,
+      series15: { temp: true, sound: true, activity: true },
+      seriesDaily: { temp: true, sound: true, activity: true }
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const fmt = (n, d = 1) => (n == null || Number.isNaN(Number(n)) ? "—" : Number(n).toFixed(d));
+    const gbDateTime = (iso) => {
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return iso;
+      return new Intl.DateTimeFormat("en-GB", {
+        day: "numeric", month: "long", year: "numeric",
+        hour: "2-digit", minute: "2-digit", timeZone: "Europe/London"
+      }).format(d);
+    };
+    const gbDay = (iso) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" }).format(new Date(iso));
+    const gbHour = (iso) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" }).format(new Date(iso));
+
+    function currentHive() {
+      return state.data.hives.find((h) => h.id === state.hiveId) || state.data.hives[0];
+    }
+
+    function inferStatus(latest) {
+      if (latest.status === "elevated_buzz" || latest.sound_db >= 58 || latest.activity_level >= 70) {
+        return { key: "elevated", label: "Elevated Buzz" };
+      }
+      if (latest.status === "active_foraging" || latest.activity_level >= 40) {
+        return { key: "foraging", label: "Active Foraging" };
+      }
+      return { key: "calm", label: "Calm Cluster" };
+    }
+
+    function extent(values) {
+      const nums = values.filter((v) => v != null && !Number.isNaN(v));
+      if (!nums.length) return { min: 0, max: 1 };
+      let min = Math.min(...nums);
+      let max = Math.max(...nums);
+      if (min === max) { min -= 1; max += 1; }
+      const pad = (max - min) * 0.12;
+      return { min: min - pad, max: max + pad };
+    }
+
+    function drawChart(canvas, labels, series, visible) {
+      const ctx = canvas.getContext("2d");
+      const dpr = window.devicePixelRatio || 1;
+      const cssW = canvas.clientWidth || 1000;
+      const cssH = canvas.clientHeight || 320;
+      canvas.width = Math.round(cssW * dpr);
+      canvas.height = Math.round(cssH * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, cssW, cssH);
+
+      const pad = { l: 46, r: 46, t: 18, b: 36 };
+      const plotW = cssW - pad.l - pad.r;
+      const plotH = cssH - pad.t - pad.b;
+      const n = labels.length;
+      const xAt = (i) => pad.l + (n <= 1 ? plotW / 2 : (i / (n - 1)) * plotW);
+
+      ctx.strokeStyle = "rgba(31,53,40,0.12)";
+      ctx.lineWidth = 1;
+      for (let g = 0; g < 4; g++) {
+        const y = pad.t + (plotH * g) / 3;
+        ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(pad.l + plotW, y); ctx.stroke();
+      }
+
+      const active = series.filter((s) => visible[s.key]);
+      const scales = {};
+      series.forEach((s) => { scales[s.key] = extent(s.values); });
+
+      function yAt(key, value) {
+        const sc = scales[key];
+        return pad.t + plotH - ((value - sc.min) / (sc.max - sc.min)) * plotH;
+      }
+
+      if (visible.activity) {
+        const s = series.find((x) => x.key === "activity");
+        ctx.fillStyle = "rgba(122, 143, 98, 0.28)";
+        const barW = Math.max(2, plotW / n * 0.62);
+        s.values.forEach((v, i) => {
+          const y = yAt("activity", v);
+          ctx.fillRect(xAt(i) - barW / 2, y, barW, pad.t + plotH - y);
+        });
+      }
+
+      series.forEach((s) => {
+        if (!visible[s.key] || s.key === "activity") return;
+        ctx.beginPath();
+        ctx.strokeStyle = s.color;
+        ctx.lineWidth = 2.2;
+        s.values.forEach((v, i) => {
+          const x = xAt(i), y = yAt(s.key, v);
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+      });
+
+      ctx.fillStyle = "#4A463E";
+      ctx.font = "12px 'Source Sans 3', sans-serif";
+      ctx.textAlign = "center";
+      const step = Math.max(1, Math.round(n / 6));
+      labels.forEach((label, i) => {
+        if (i % step !== 0 && i !== n - 1) return;
+        ctx.fillText(label, xAt(i), cssH - 12);
+      });
+
+      ctx.textAlign = "right";
+      if (visible.temp) {
+        ctx.fillStyle = "#C8831A";
+        ctx.fillText(fmt(scales.temp.max, 0) + "°", pad.l - 8, pad.t + 10);
+        ctx.fillText(fmt(scales.temp.min, 0) + "°", pad.l - 8, pad.t + plotH);
+      }
+      ctx.textAlign = "left";
+      if (visible.sound) {
+        ctx.fillStyle = "#1F3528";
+        ctx.fillText(fmt(scales.sound.max, 0) + " dB", pad.l + plotW + 8, pad.t + 10);
+        ctx.fillText(fmt(scales.sound.min, 0) + " dB", pad.l + plotW + 8, pad.t + plotH);
+      }
+
+      canvas._chart = { labels, series, visible, xAt, pad, plotW, n, cssW, cssH };
+    }
+
+    function bindTooltip(canvas) {
+      const tip = $("tooltip");
+      const show = (ev) => {
+        const chart = canvas._chart;
+        if (!chart) return;
+        const rect = canvas.getBoundingClientRect();
+        const x = (ev.clientX || (ev.touches && ev.touches[0].clientX)) - rect.left;
+        let best = 0, bestDist = Infinity;
+        for (let i = 0; i < chart.n; i++) {
+          const dist = Math.abs(chart.xAt(i) - x);
+          if (dist < bestDist) { bestDist = dist; best = i; }
+        }
+        const parts = [chart.labels[best]];
+        chart.series.forEach((s) => {
+          if (!chart.visible[s.key]) return;
+          parts.push(`${s.name}: ${fmt(s.values[best], s.digits)}${s.unit}`);
+        });
+        tip.style.display = "block";
+        tip.style.left = `${(ev.clientX || 0) + 12}px`;
+        tip.style.top = `${(ev.clientY || 0) + 12}px`;
+        tip.textContent = parts.join(" · ");
+      };
+      canvas.addEventListener("mousemove", show);
+      canvas.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+    }
+
+    function renderCharts() {
+      const hive = currentHive();
+      const labels15 = hive.readings_15min.map((r) => gbHour(r.timestamp));
+      drawChart($("chart-15"), labels15, [
+        { key: "temp", name: "Temperature", unit: "°C", digits: 1, color: "#C8831A", values: hive.readings_15min.map((r) => r.hive_temp_c) },
+        { key: "sound", name: "Sound", unit: " dB", digits: 1, color: "#1F3528", values: hive.readings_15min.map((r) => r.sound_db) },
+        { key: "activity", name: "Activity", unit: "", digits: 0, color: "#7A8F62", values: hive.readings_15min.map((r) => r.activity_level) }
+      ], state.series15);
+
+      const labelsDaily = hive.daily_values.map((r) => gbDay(r.date + "T12:00:00+00:00"));
+      drawChart($("chart-daily"), labelsDaily, [
+        { key: "temp", name: "Temperature", unit: "°C", digits: 1, color: "#C8831A", values: hive.daily_values.map((r) => r.hive_temp_c_avg) },
+        { key: "sound", name: "Sound", unit: " dB", digits: 1, color: "#1F3528", values: hive.daily_values.map((r) => r.sound_db_avg) },
+        { key: "activity", name: "Activity", unit: "", digits: 0, color: "#7A8F62", values: hive.daily_values.map((r) => r.activity_level_avg) }
+      ], state.seriesDaily);
+    }
+
+    function renderHive() {
+      const hive = currentHive();
+      const latest = hive.latest;
+      $("stat-temp").textContent = `${fmt(latest.hive_temp_c)}°C`;
+      $("stat-sound").textContent = `${fmt(latest.sound_db)} dB`;
+      $("stat-hz").textContent = `${Math.round(latest.buzz_hz)} Hz`;
+      $("stat-activity").textContent = `${Math.round(latest.activity_level)}`;
+      $("stat-weight").textContent = `${fmt(latest.hive_weight_kg, 2)} kg`;
+      const status = inferStatus(latest);
+      $("hive-status").className = "status" + (status.key === "calm" ? "" : " " + status.key);
+      $("hive-status").textContent = status.label;
+      $("hive-note").textContent = `${hive.name} · ${hive.location_note} · reading ${gbDateTime(latest.timestamp)}`;
+      [...$("hive-tabs").children].forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.hive === hive.id)));
+      renderCharts();
+    }
+
+    function renderWeather(station) {
+      const latest = station.latest;
+      $("wx-temp").textContent = `${fmt(latest.outdoor_temp_c)}°C`;
+      $("wx-hum").textContent = `${latest.humidity_pct}%`;
+      $("wx-press").textContent = `${fmt(latest.pressure_hpa)} hPa`;
+      $("wx-wind").textContent = `${fmt(latest.wind_speed_mph)} mph`;
+      $("wx-rain").textContent = `${fmt(latest.rainfall_mm)} mm`;
+      $("wx-house").textContent = `${fmt(latest.bee_house_temp_c)}°C`;
+      $("weather-meta").textContent = `Latest garden reading ${gbDateTime(latest.timestamp)}. Rainfall today ${fmt(latest.rainfall_today_mm ?? 0)} mm.`;
+    }
+
+    function setupToggles(rootId, bag) {
+      $(rootId).addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        const key = btn.dataset.series;
+        const onCount = Object.values(bag).filter(Boolean).length;
+        if (bag[key] && onCount === 1) return;
+        bag[key] = !bag[key];
+        btn.setAttribute("aria-pressed", String(bag[key]));
+        renderCharts();
+      });
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("./data.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("Could not load data.json");
+        state.data = await res.json();
+        state.hiveId = state.data.hives[0].id;
+        $("sample-badge").textContent = state.data.meta.data_mode === "live"
+          ? (state.data.meta.sample_label || "Live bee-house readings")
+          : "Sample / Synthetic Data";
+        $("page-meta").textContent = `${state.data.meta.station_name} · ${state.data.meta.location} · last updated ${gbDateTime(state.data.meta.last_updated)}`;
+        $("hive-tabs").innerHTML = state.data.hives.map((h) => `<button type="button" data-hive="${h.id}" aria-pressed="false">${h.name}</button>`).join("");
+        $("hive-tabs").addEventListener("click", (e) => {
+          const btn = e.target.closest("button");
+          if (!btn) return;
+          state.hiveId = btn.dataset.hive;
+          renderHive();
+        });
+        setupToggles("toggle-15", state.series15);
+        setupToggles("toggle-daily", state.seriesDaily);
+        bindTooltip($("chart-15"));
+        bindTooltip($("chart-daily"));
+        renderWeather(state.data.weather_station);
+        renderHive();
+        window.addEventListener("resize", renderCharts);
+      } catch (err) {
+        $("page-meta").innerHTML = `<span class="error">Could not load ./data.json. Serve this folder over HTTP so the hive readings can be read.</span>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

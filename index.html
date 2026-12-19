@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cannock Wood Honey · Raw honey from the edge of Cannock Chase</title>
+  <meta name="description" content="Small-batch honey from Cannock Wood, Staffordshire, on the edge of Cannock Chase. Preparing for the 2027 harvest, with live village weather and a seasonal forage guide.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon fill='%231F3528' points='16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23E0A43B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --linen: #FAF6EE;
+      --cream: #F3EBDD;
+      --forest: #1F3528;
+      --forest-deep: #16261C;
+      --amber: #C8831A;
+      --gold: #E0A43B;
+      --ink: #1E1D1A;
+      --ink-soft: #4A463E;
+      --rule: rgba(31, 53, 40, 0.14);
+      --card: #FFFCF6;
+      --shadow: 0 10px 30px rgba(31, 53, 40, 0.08);
+      --serif: "Fraunces", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(224, 164, 59, 0.12), transparent 28%),
+        linear-gradient(180deg, var(--linen), var(--cream));
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: var(--forest); }
+    a:hover { color: var(--amber); }
+    .skip {
+      position: absolute; left: -999px; top: 0;
+      background: var(--forest); color: var(--linen); padding: 0.6rem 1rem;
+    }
+    .skip:focus { left: 0.75rem; top: 0.75rem; z-index: 20; }
+    .wrap { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(250, 246, 238, 0.92);
+      border-bottom: 1px solid var(--rule);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; min-height: 4.4rem;
+    }
+    .wordmark {
+      display: flex; align-items: center; gap: 0.7rem;
+      text-decoration: none; color: var(--forest);
+    }
+    .wordmark strong {
+      font-family: var(--serif); font-size: 1.2rem; font-weight: 650; letter-spacing: 0.01em;
+    }
+    .wordmark span { display: block; font-size: 0.78rem; color: var(--ink-soft); letter-spacing: 0.08em; text-transform: uppercase; }
+    .nav { display: flex; align-items: center; gap: 1.1rem; }
+    .nav a { text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 0; border-radius: 999px; padding: 0.7rem 1.15rem;
+      background: var(--forest); color: var(--linen); text-decoration: none;
+      font-weight: 700; font-family: inherit; cursor: pointer;
+    }
+    .btn:hover { background: var(--forest-deep); color: var(--linen); }
+    .btn-ghost {
+      background: transparent; color: var(--forest); border: 1px solid var(--forest);
+    }
+    .btn-ghost:hover { background: var(--forest); color: var(--linen); }
+    .menu-toggle { display: none; background: none; border: 1px solid var(--rule); border-radius: 0.5rem; padding: 0.4rem 0.6rem; }
+    .hero { padding: 3.4rem 0 2.4rem; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 2.4rem; align-items: center; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      color: var(--amber); font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; font-size: 0.78rem;
+    }
+    h1, h2, h3 { font-family: var(--serif); line-height: 1.15; color: var(--forest); margin: 0 0 0.8rem; }
+    h1 { font-size: clamp(2.3rem, 5vw, 4.1rem); font-weight: 650; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+    h3 { font-size: 1.3rem; }
+    .lede { font-size: 1.15rem; color: var(--ink-soft); max-width: 38rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+    .hero-art {
+      background: var(--card); border: 1px solid var(--rule); border-radius: 1.4rem;
+      padding: 1rem; box-shadow: var(--shadow);
+    }
+    .section { padding: 3.2rem 0; }
+    .section-head { display: flex; justify-content: space-between; gap: 1rem; align-items: end; margin-bottom: 1.4rem; }
+    .muted { color: var(--ink-soft); }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      background: #F4E2B8; color: #6A4A10; border-radius: 999px;
+      padding: 0.2rem 0.65rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+    }
+    .grid-3, .grid-4, .weather-grid, .stat-grid, .jar-grid, .plant-grid {
+      display: grid; gap: 1rem;
+    }
+    .grid-3, .jar-grid, .plant-grid { grid-template-columns: repeat(3, 1fr); }
+    .grid-4, .stat-grid { grid-template-columns: repeat(4, 1fr); }
+    .weather-grid { grid-template-columns: 1.1fr 0.9fr; }
+    .card {
+      background: var(--card); border: 1px solid var(--rule); border-radius: 1.1rem;
+      padding: 1.15rem 1.2rem; box-shadow: var(--shadow);
+      min-width: 0;
+    }
+    .weather-grid > * { min-width: 0; }
+    .stat-label { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+    .stat-value { font-family: var(--serif); font-size: 1.8rem; color: var(--forest); line-height: 1.1; margin-top: 0.25rem; }
+    .flight {
+      display: flex; gap: 0.9rem; align-items: flex-start;
+      border-left: 4px solid var(--amber); padding-left: 0.9rem; margin-top: 1rem;
+    }
+    .flight.good { border-color: #3E7A4A; }
+    .flight.poor { border-color: #8A4B2F; }
+    .hourly {
+      display: grid; grid-auto-flow: column; grid-auto-columns: minmax(4.4rem, 1fr);
+      gap: 0.45rem; overflow-x: auto; padding-bottom: 0.3rem;
+      max-width: 100%;
+    }
+    .hour {
+      background: var(--cream); border-radius: 0.8rem; padding: 0.55rem 0.4rem; text-align: center; min-width: 4.4rem;
+    }
+    .hour strong { display: block; color: var(--forest); }
+    .month-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+    .month-row button {
+      border: 1px solid var(--rule); background: var(--card); color: var(--forest);
+      border-radius: 999px; padding: 0.35rem 0.7rem; font: inherit; font-weight: 600; cursor: pointer;
+    }
+    .month-row button[aria-pressed="true"] { background: var(--forest); color: var(--linen); }
+    .plant-card h3 { margin-bottom: 0.35rem; }
+    .swatch {
+      width: 0.9rem; height: 0.9rem; border-radius: 50%; display: inline-block;
+      border: 1px solid rgba(30, 29, 26, 0.2); vertical-align: middle; margin-right: 0.3rem;
+    }
+    .value-pill { font-size: 0.8rem; font-weight: 700; color: var(--amber); }
+    .story-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 1.4rem; }
+    .place-list { margin: 0; padding: 0; list-style: none; }
+    .place-list li { padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
+    .jar {
+      position: relative; overflow: hidden;
+    }
+    .jar-visual { height: 150px; display: grid; place-items: center; margin-bottom: 0.6rem; }
+    .coming {
+      position: absolute; top: 0.9rem; right: 0.9rem;
+      background: var(--forest); color: var(--linen); border-radius: 999px;
+      padding: 0.2rem 0.6rem; font-size: 0.75rem; font-weight: 700;
+    }
+    .divider { display: flex; justify-content: center; opacity: 0.7; }
+    footer {
+      background: var(--forest); color: #E8E0D2; padding: 2rem 0; margin-top: 1rem;
+    }
+    footer a { color: var(--gold); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .error { color: #8A4B2F; }
+    @media (max-width: 900px) {
+      .hero-grid, .weather-grid, .story-grid, .grid-3, .jar-grid, .plant-grid { grid-template-columns: 1fr 1fr; }
+      .grid-4, .stat-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .menu-toggle { display: inline-flex; }
+      .nav {
+        display: none; position: absolute; left: 0; right: 0; top: 4.4rem;
+        background: var(--linen); border-bottom: 1px solid var(--rule);
+        flex-direction: column; align-items: stretch; padding: 0.8rem 1rem 1rem;
+      }
+      .nav.open { display: flex; }
+      .hero-grid, .weather-grid, .story-grid, .grid-3, .jar-grid, .plant-grid, .grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .stat-grid { grid-template-columns: 1fr 1fr; }
+      #weather-now .stat-value { font-size: 1.45rem; }
+      .section-head { flex-direction: column; align-items: start; }
+      h1 { font-size: 2.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" id="top">
+        <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+          <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="#1F3528"/>
+          <circle cx="19" cy="19" r="6.2" fill="#E0A43B"/>
+          <path d="M19 13.2c1.6 2.2 1.6 4.4 0 6.6-1.6-2.2-1.6-4.4 0-6.6z" fill="#1F3528"/>
+        </svg>
+        <div>
+          <strong>Cannock Wood Honey</strong>
+          <span>Staffordshire · 2027 harvest</span>
+        </div>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav">
+        <a href="#story">Story</a>
+        <a href="#weather">Weather</a>
+        <a href="#forage">Forage</a>
+        <a href="#harvest">The Harvest</a>
+        <a class="btn" href="dashboard.html">Hive Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">Cannock Wood · Cannock Chase · Staffordshire</p>
+          <h1>Raw honey from the woodland edge of Cannock Chase.</h1>
+          <p class="lede">Small-batch honey from hives in Cannock Wood, neighbouring Gentleshaw Common and Burntwood. We are preparing for the 2027 harvest: raw, minimally filtered, and unblended, jarred from our own hives.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#harvest">See the 2027 harvest</a>
+            <a class="btn btn-ghost" href="#forage">Explore the seasonal forage</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 420 300" role="img">
+            <rect width="420" height="300" rx="18" fill="#F3EBDD"/>
+            <path d="M0 190 C70 150 120 210 190 170 C250 138 310 188 420 150 L420 300 L0 300 Z" fill="#1F3528"/>
+            <path d="M0 220 C90 190 150 240 230 205 C300 176 350 220 420 198 L420 300 L0 300 Z" fill="#2C4A38"/>
+            <circle cx="318" cy="68" r="28" fill="#E0A43B"/>
+            <g fill="#C8831A">
+              <polygon points="86,168 104,178 104,198 86,208 68,198 68,178"/>
+              <polygon points="128,156 146,166 146,186 128,196 110,186 110,166"/>
+            </g>
+            <g fill="#E0A43B">
+              <circle cx="250" cy="118" r="3"/>
+              <circle cx="268" cy="108" r="2.4"/>
+              <circle cx="236" cy="104" r="2"/>
+            </g>
+            <path d="M40 86 C70 70 90 96 118 78" fill="none" stroke="#1F3528" stroke-width="2"/>
+            <path d="M48 78 C62 92 78 70 96 86" fill="none" stroke="#C8831A" stroke-width="1.6"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider wrap" aria-hidden="true">
+      <svg width="220" height="18" viewBox="0 0 220 18">
+        <path d="M0 9 H80" stroke="#C8831A" stroke-width="1"/>
+        <polygon points="110,2 118,9 110,16 102,9" fill="#1F3528"/>
+        <path d="M140 9 H220" stroke="#C8831A" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <section class="section wrap" id="weather">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Live from the village</p>
+          <h2>Cannock Wood weather</h2>
+          <p class="muted">Current conditions and today’s forecast for Cannock Wood, fetched from Open-Meteo.</p>
+        </div>
+        <p class="muted" id="weather-source">Checking the latest forecast…</p>
+      </div>
+      <div class="weather-grid">
+        <article class="card">
+          <div class="stat-grid" id="weather-now">
+            <div><div class="stat-label">Temperature</div><div class="stat-value" id="wx-temp">—</div></div>
+            <div><div class="stat-label">Feels like</div><div class="stat-value" id="wx-feels">—</div></div>
+            <div><div class="stat-label">Wind</div><div class="stat-value" id="wx-wind">—</div></div>
+            <div><div class="stat-label">Rain chance</div><div class="stat-value" id="wx-rain">—</div></div>
+          </div>
+          <p id="wx-condition" class="muted" style="margin:0.9rem 0 0;">Waiting for the Cannock Wood forecast.</p>
+          <div class="flight" id="flight-box">
+            <div>
+              <strong id="flight-title">Bee flight conditions</strong>
+              <p class="muted" id="flight-copy" style="margin:0.25rem 0 0;">Assessing temperature, wind and rain for honeybee flight.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Today in Cannock Wood</h3>
+          <p class="muted" id="wx-day">Daily forecast will appear here.</p>
+          <div class="hourly" id="hourly"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="beehouse">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Garden bee house</p>
+          <h2>Bee-house weather summary</h2>
+          <p class="muted">A short reading from the Cannock Wood Bee House station. Full hive charts live on the dashboard.</p>
+        </div>
+        <span class="badge" id="sample-badge">Sample / Synthetic Data</span>
+      </div>
+      <div class="stat-grid" id="station-stats">
+        <article class="card"><div class="stat-label">Outdoor</div><div class="stat-value" id="st-temp">—</div></article>
+        <article class="card"><div class="stat-label">Humidity</div><div class="stat-value" id="st-hum">—</div></article>
+        <article class="card"><div class="stat-label">Pressure</div><div class="stat-value" id="st-press">—</div></article>
+        <article class="card"><div class="stat-label">Wind</div><div class="stat-value" id="st-wind">—</div></article>
+      </div>
+      <p class="muted" id="station-meta" style="margin-top:0.9rem;"></p>
+      <p><a class="btn" href="dashboard.html">Open the Hive Dashboard</a></p>
+    </section>
+
+    <section class="section wrap" id="forage">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Cannock Chase &amp; Staffordshire</p>
+          <h2>Forage plants this month</h2>
+          <p class="muted">What local bees can work now, with British plant names, nectar and pollen value, and pollen colour.</p>
+        </div>
+      </div>
+      <div class="month-row" id="month-row" role="toolbar" aria-label="Browse forage by month"></div>
+      <p class="muted" id="forage-intro"></p>
+      <div class="plant-grid" id="plant-grid"></div>
+    </section>
+
+    <section class="section wrap" id="story">
+      <div class="story-grid">
+        <div>
+          <p class="kicker">Our story &amp; provenance</p>
+          <h2>A village on the Chase edge</h2>
+          <p>Cannock Wood sits wholly within the Cannock Chase landscape, with Gentleshaw Common close by to the south-east and Burntwood a short way down the lanes. The bees work village gardens and hedgerows, the common’s heath and scrub, and the woodland edge of the Chase.</p>
+          <p>The honey is taken from our own hives and jarred locally. It is raw, only lightly strained, and left unblended, so a spring jar tastes of blossom and a late-summer jar can carry the heather of the Chase. Nothing is mixed in from elsewhere to even out the season.</p>
+        </div>
+        <aside class="card">
+          <h3>The ground the bees cover</h3>
+          <ul class="place-list">
+            <li><strong>Cannock Wood</strong><br><span class="muted">Village hives and garden forage on the northern Chase edge.</span></li>
+            <li><strong>Gentleshaw Common</strong><br><span class="muted">Lowland heath with heather, bilberry and open forage nearby.</span></li>
+            <li><strong>Burntwood</strong><br><span class="muted">Neighbouring town and field margins within flying distance.</span></li>
+            <li><strong>Cannock Chase</strong><br><span class="muted">Heathland of ling, bell heather and oak-birch woodland.</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" id="harvest">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Coming 2027</p>
+          <h2>The 2027 harvest</h2>
+          <p class="muted">Three seasonal jars are planned, in classic 227g and 340g sizes. These are previews for the coming harvest, not current stock.</p>
+        </div>
+      </div>
+      <div class="jar-grid">
+        <article class="card jar">
+          <span class="coming">Coming 2027</span>
+          <div class="jar-visual">
+            <svg width="78" height="120" viewBox="0 0 78 120" aria-hidden="true">
+              <rect x="24" y="8" width="30" height="12" rx="2" fill="#1F3528"/>
+              <rect x="16" y="20" width="46" height="88" rx="10" fill="#E0A43B"/>
+              <rect x="22" y="48" width="34" height="28" rx="3" fill="#FAF6EE"/>
+            </svg>
+          </div>
+          <h3>Spring Blossom</h3>
+          <p class="muted">Apple, hawthorn, dandelion and sycamore. A light, floral honey from the first main flow. 227g / 340g.</p>
+        </article>
+        <article class="card jar">
+          <span class="coming">Coming 2027</span>
+          <div class="jar-visual">
+            <svg width="78" height="120" viewBox="0 0 78 120" aria-hidden="true">
+              <rect x="24" y="8" width="30" height="12" rx="2" fill="#1F3528"/>
+              <rect x="16" y="20" width="46" height="88" rx="10" fill="#C8831A"/>
+              <rect x="22" y="48" width="34" height="28" rx="3" fill="#FAF6EE"/>
+            </svg>
+          </div>
+          <h3>Summer Woodland &amp; Bramble</h3>
+          <p class="muted">Bramble, clover, lime and sweet chestnut. A rounder, deeper summer honey from hedgerow and woodland. 227g / 340g.</p>
+        </article>
+        <article class="card jar">
+          <span class="coming">Coming 2027</span>
+          <div class="jar-visual">
+            <svg width="78" height="120" viewBox="0 0 78 120" aria-hidden="true">
+              <rect x="24" y="8" width="30" height="12" rx="2" fill="#1F3528"/>
+              <rect x="16" y="20" width="46" height="88" rx="10" fill="#8A4B2F"/>
+              <rect x="22" y="48" width="34" height="28" rx="3" fill="#FAF6EE"/>
+            </svg>
+          </div>
+          <h3>Late-Summer Chase Heather</h3>
+          <p class="muted">Bell heather and ling from Cannock Chase. A darker, aromatic heather honey, typically thicker in the jar. 227g / 340g.</p>
+        </article>
+      </div>
+      <article class="card" style="margin-top:1rem;">
+        <h3>2027 Harvest Updates</h3>
+        <p class="muted" style="margin:0;">Full shop ordering opens with the 2027 harvest. This page will carry the harvest note when the jars are ready. There is no online checkout and no stock for sale yet.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong>© Cannock Wood Honey 2027</strong>
+        <div>Cannock Wood, Staffordshire, England</div>
+      </div>
+      <div>Full shop ordering opens with the 2027 harvest. <a href="dashboard.html">Hive Dashboard</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    const FORAGE = {
+      0: {
+        intro: "Midwinter forage is scarce. On milder days bees may take pollen from winter-flowering shrubs.",
+        plants: [
+          { name: "Winter-flowering heather", latin: "Erica carnea", value: "Nectar and pollen", pollen: "#F4EFE4", note: "A useful winter stand-by in gardens when the weather lifts above about 10°C." },
+          { name: "Mahonia", latin: "Mahonia aquifolium", value: "Nectar and pollen", pollen: "#E0A43B", note: "Scented yellow flowers that can open through the winter months." },
+          { name: "Laurustinus", latin: "Viburnum tinus", value: "Nectar and pollen", pollen: "#F3EBDD", note: "Evergreen shrub, often in flower from late autumn into winter." },
+          { name: "Ivy", latin: "Hedera helix", value: "Late nectar and pollen", pollen: "#C8831A", note: "The main ivy flow is usually over, though a few late flowers may linger." }
+        ]
+      },
+      1: {
+        intro: "Late January can bring the first catkins and snowdrops, weather permitting.",
+        plants: [
+          { name: "Winter-flowering heather", latin: "Erica carnea", value: "Nectar and pollen", pollen: "#F4EFE4", note: "Still valuable on mild winter afternoons." },
+          { name: "Mahonia", latin: "Mahonia aquifolium", value: "Nectar and pollen", pollen: "#E0A43B", note: "Often at its best in late winter." },
+          { name: "Laurustinus", latin: "Viburnum tinus", value: "Nectar and pollen", pollen: "#F3EBDD", note: "Continues to offer winter forage in sheltered gardens." },
+          { name: "Snowdrop", latin: "Galanthus nivalis", value: "Early pollen", pollen: "#D9782A", note: "Starts late January in a mild spell; more a pollen plant than a nectar flow." },
+          { name: "Hazel", latin: "Corylus avellana", value: "Early pollen", pollen: "#E6C35C", note: "Catkins may open late in the month, giving the first hedgerow pollen." }
+        ]
+      },
+      2: {
+        intro: "February forage builds slowly: snowdrops, crocus, hazel and the first willows.",
+        plants: [
+          { name: "Snowdrop", latin: "Galanthus nivalis", value: "Pollen", pollen: "#D9782A", note: "A welcome early pollen source on sunny February days." },
+          { name: "Crocus", latin: "Crocus spp.", value: "Pollen and some nectar", pollen: "#E0A43B", note: "Garden crocuses draw bees as soon as the flowers open." },
+          { name: "Hazel", latin: "Corylus avellana", value: "Pollen", pollen: "#E6C35C", note: "Catkins shed pale yellow pollen along lanes and woodland edges." },
+          { name: "Goat willow", latin: "Salix caprea", value: "Pollen and nectar", pollen: "#E0A43B", note: "Pussy willow may start late in the month in a mild spring." },
+          { name: "Winter aconite", latin: "Eranthis hyemalis", value: "Pollen", pollen: "#E0A43B", note: "Low golden flowers, useful when little else is open." }
+        ]
+      },
+      3: {
+        intro: "Early spring forage: willow, hazel remnants, celandine and the first dandelions.",
+        plants: [
+          { name: "Goat willow", latin: "Salix caprea", value: "Pollen and nectar", pollen: "#E0A43B", note: "One of the most important early spring trees for colony build-up." },
+          { name: "Hazel", latin: "Corylus avellana", value: "Pollen", pollen: "#E6C35C", note: "Still useful early in the month." },
+          { name: "Crocus", latin: "Crocus spp.", value: "Pollen", pollen: "#E0A43B", note: "Garden flowers continue while the hedges wake up." },
+          { name: "Lesser celandine", latin: "Ficaria verna", value: "Pollen", pollen: "#E0A43B", note: "Bright woodland and bank flowers on the Chase edge." },
+          { name: "Dandelion", latin: "Taraxacum officinale", value: "Nectar and pollen", pollen: "#D9782A", note: "Begins to open on warmer banks and lawns." },
+          { name: "Blackthorn", latin: "Prunus spinosa", value: "Nectar and pollen", pollen: "#F3EBDD", note: "White blossom on hedgerows before the leaves." }
+        ]
+      },
+      4: {
+        intro: "April blossom: dandelion, fruit trees, sycamore and oilseed rape.",
+        plants: [
+          { name: "Dandelion", latin: "Taraxacum officinale", value: "Nectar and pollen", pollen: "#D9782A", note: "A major April forage plant on grassland and verges." },
+          { name: "Apple", latin: "Malus domestica", value: "Nectar and pollen", pollen: "#F4EFE4", note: "Orchard and garden blossom around Cannock Wood." },
+          { name: "Sycamore", latin: "Acer pseudoplatanus", value: "Nectar and pollen", pollen: "#C5C07A", note: "A generous spring tree, common in Staffordshire hedgerows and woods." },
+          { name: "Oilseed rape", latin: "Brassica napus", value: "Nectar and pollen", pollen: "#E0A43B", note: "Where grown locally, a strong yellow field flow." },
+          { name: "Hawthorn", latin: "Crataegus monogyna", value: "Nectar and pollen", pollen: "#C4B48A", note: "May start late in the month; more usually a May hedgerow tree." },
+          { name: "Bluebell", latin: "Hyacinthoides non-scripta", value: "Mainly pollen", pollen: "#D9D3C5", note: "Woodland carpets on the Chase; visited, though not a heavy nectar crop." }
+        ]
+      },
+      5: {
+        intro: "May brings hawthorn, remaining fruit blossom, sycamore and the first clover.",
+        plants: [
+          { name: "Hawthorn", latin: "Crataegus monogyna", value: "Nectar and pollen", pollen: "#C4B48A", note: "May blossom on hedges around Cannock Wood and Gentleshaw." },
+          { name: "Apple", latin: "Malus domestica", value: "Nectar and pollen", pollen: "#F4EFE4", note: "Later apple varieties may still be in flower." },
+          { name: "Sycamore", latin: "Acer pseudoplatanus", value: "Nectar and pollen", pollen: "#C5C07A", note: "Continues as a useful woodland and hedgerow tree." },
+          { name: "Oilseed rape", latin: "Brassica napus", value: "Nectar and pollen", pollen: "#E0A43B", note: "Field rape can still be flowering early in the month." },
+          { name: "Horse chestnut", latin: "Aesculus hippocastanum", value: "Nectar and pollen", pollen: "#C8831A", note: "Candle flowers, with distinctive red pollen guides." },
+          { name: "White clover", latin: "Trifolium repens", value: "Nectar", pollen: "#C4B48A", note: "Starts to appear in pasture and lawns towards the end of May." }
+        ]
+      },
+      6: {
+        intro: "Early summer: white clover, bramble beginning, and lime coming into flower.",
+        plants: [
+          { name: "White clover", latin: "Trifolium repens", value: "Nectar", pollen: "#C4B48A", note: "A mainstay of summer pasture honey." },
+          { name: "Bramble", latin: "Rubus fruticosus", value: "Nectar and pollen", pollen: "#D9D3C5", note: "Blackberry starts flowering along hedges and woodland rides." },
+          { name: "Lime", latin: "Tilia × europaea", value: "Nectar", pollen: "#E6C35C", note: "Often begins late in June; a classic English summer tree." },
+          { name: "Raspberry", latin: "Rubus idaeus", value: "Nectar", pollen: "#F4EFE4", note: "Garden and woodland raspberry, rich in nectar." },
+          { name: "Bird’s-foot trefoil", latin: "Lotus corniculatus", value: "Nectar and pollen", pollen: "#E0A43B", note: "A useful meadow plant on poorer grassland." }
+        ]
+      },
+      7: {
+        intro: "High summer forage: bramble, lime, sweet chestnut and clover.",
+        plants: [
+          { name: "Bramble", latin: "Rubus fruticosus", value: "Nectar and pollen", pollen: "#D9D3C5", note: "Often the backbone of a Staffordshire summer crop." },
+          { name: "Lime", latin: "Tilia × europaea", value: "Nectar", pollen: "#E6C35C", note: "Fragrant lime nectar, usually in July." },
+          { name: "Sweet chestnut", latin: "Castanea sativa", value: "Nectar and pollen", pollen: "#E6C35C", note: "Catkins give a strong, distinctive summer flow where trees are present." },
+          { name: "White clover", latin: "Trifolium repens", value: "Nectar", pollen: "#C4B48A", note: "Continues while pasture stays in flower." },
+          { name: "Rosebay willowherb", latin: "Chamaenerion angustifolium", value: "Nectar", pollen: "#7BA05B", note: "Tall pink spikes on disturbed ground and woodland edges, often from July." }
+        ]
+      },
+      8: {
+        intro: "Late summer on the Chase: bell heather, ling, willowherb and Himalayan balsam.",
+        plants: [
+          { name: "Bell heather", latin: "Erica cinerea", value: "Nectar and pollen", pollen: "#D9D3C5", note: "Dark purple bells on the dry heath of Cannock Chase and Gentleshaw Common." },
+          { name: "Ling heather", latin: "Calluna vulgaris", value: "Nectar and pollen", pollen: "#F4EFE4", note: "The dominant Chase heather, flowering from August into early autumn." },
+          { name: "Rosebay willowherb", latin: "Chamaenerion angustifolium", value: "Nectar", pollen: "#7BA05B", note: "Still flowering on rides and clearings." },
+          { name: "Himalayan balsam", latin: "Impatiens glandulifera", value: "Nectar and pollen", pollen: "#F4EFE4", note: "A late nectar plant on damp ground, though invasive in the wider countryside." },
+          { name: "Bramble", latin: "Rubus fruticosus", value: "Nectar and pollen", pollen: "#D9D3C5", note: "Later flowers and fruiting canes still draw bees." }
+        ]
+      },
+      9: {
+        intro: "September heather continues, with ivy beginning its important late flow.",
+        plants: [
+          { name: "Ling heather", latin: "Calluna vulgaris", value: "Nectar and pollen", pollen: "#F4EFE4", note: "Often still in flower on Cannock Chase into September." },
+          { name: "Bell heather", latin: "Erica cinerea", value: "Nectar and pollen", pollen: "#D9D3C5", note: "Tails off as ling carries the heath." },
+          { name: "Himalayan balsam", latin: "Impatiens glandulifera", value: "Nectar", pollen: "#F4EFE4", note: "Can remain useful until the first frosts." },
+          { name: "Ivy", latin: "Hedera helix", value: "Nectar and pollen", pollen: "#C8831A", note: "Starts to flower; vital late pollen and nectar for winter stores." },
+          { name: "Rosebay willowherb", latin: "Chamaenerion angustifolium", value: "Nectar", pollen: "#7BA05B", note: "A few late spikes may still be open." }
+        ]
+      },
+      10: {
+        intro: "October belongs to ivy, the last substantial forage of the year.",
+        plants: [
+          { name: "Ivy", latin: "Hedera helix", value: "Nectar and pollen", pollen: "#C8831A", note: "The key late-autumn plant for pollen and nectar before winter." },
+          { name: "Ling heather", latin: "Calluna vulgaris", value: "Nectar and pollen", pollen: "#F4EFE4", note: "A few late flowers may linger on the heath after the main bloom." },
+          { name: "Laurustinus", latin: "Viburnum tinus", value: "Nectar and pollen", pollen: "#F3EBDD", note: "Garden shrubs start to offer autumn forage." }
+        ]
+      },
+      11: {
+        intro: "November forage is thin. Ivy may finish, and winter shrubs begin.",
+        plants: [
+          { name: "Ivy", latin: "Hedera helix", value: "Nectar and pollen", pollen: "#C8831A", note: "The last ivy flowers can still be worked on mild November days." },
+          { name: "Winter-flowering heather", latin: "Erica carnea", value: "Nectar and pollen", pollen: "#F4EFE4", note: "Starts to come into flower as autumn closes." },
+          { name: "Mahonia", latin: "Mahonia aquifolium", value: "Nectar and pollen", pollen: "#E0A43B", note: "May open late in the month in sheltered gardens." },
+          { name: "Laurustinus", latin: "Viburnum tinus", value: "Nectar and pollen", pollen: "#F3EBDD", note: "A dependable late-autumn and winter shrub." }
+        ]
+      }
+    };
+
+    const WMO = {
+      0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
+      45: "Fog", 48: "Rime fog", 51: "Light drizzle", 53: "Drizzle", 55: "Heavy drizzle",
+      61: "Light rain", 63: "Rain", 65: "Heavy rain", 66: "Freezing rain", 67: "Heavy freezing rain",
+      71: "Light snow", 73: "Snow", 75: "Heavy snow", 77: "Snow grains",
+      80: "Light showers", 81: "Showers", 82: "Heavy showers",
+      85: "Snow showers", 86: "Heavy snow showers",
+      95: "Thunderstorm", 96: "Thunderstorm with hail", 99: "Heavy thunderstorm with hail"
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const fmt = (n, d = 1) => (n == null || Number.isNaN(n) ? "—" : Number(n).toFixed(d));
+    const gbDateTime = (iso) => {
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return iso;
+      return new Intl.DateTimeFormat("en-GB", {
+        day: "numeric", month: "long", year: "numeric",
+        hour: "2-digit", minute: "2-digit", timeZone: "Europe/London"
+      }).format(d);
+    };
+
+    function weatherLabel(code) {
+      return WMO[code] || "Conditions unavailable";
+    }
+
+    function beeFlight({ temp, wind, gust, precip, rainChance, weatherCode }) {
+      const wetCodes = new Set([51,53,55,56,57,61,63,65,66,67,71,73,75,77,80,81,82,85,86,95,96,99]);
+      const wet = (precip != null && precip > 0.1) || (rainChance != null && rainChance >= 60) || wetCodes.has(weatherCode);
+      const windy = (wind != null && wind >= 15) || (gust != null && gust >= 25);
+      if (temp != null && temp < 12) {
+        return { tone: "poor", title: "Too cold for steady foraging", copy: `At ${fmt(temp)}°C, honeybees are unlikely to fly far. Winter colonies stay clustered unless the afternoon turns much milder.` };
+      }
+      if (wet) {
+        return { tone: "poor", title: "Too wet for foraging", copy: "Rain or a high chance of rain will keep most bees in the hive, even if the air is mild." };
+      }
+      if (windy) {
+        return { tone: "poor", title: "Too windy for easy flight", copy: `A wind of ${fmt(wind)} mph, with stronger gusts, makes foraging hard work on the Chase edge.` };
+      }
+      if (temp >= 15 && wind < 12) {
+        return { tone: "good", title: "Good foraging weather", copy: "Mild, reasonably calm and dry: suitable conditions for honeybees to work nearby forage." };
+      }
+      return { tone: "", title: "Limited flight weather", copy: "Bees may fly, but cooler air or a fresh breeze will keep trips shorter than on a warm, still day." };
+    }
+
+    function renderFlight(assessment) {
+      const box = $("flight-box");
+      box.className = "flight" + (assessment.tone ? " " + assessment.tone : "");
+      $("flight-title").textContent = assessment.title;
+      $("flight-copy").textContent = assessment.copy;
+    }
+
+    function renderHourly(hourly) {
+      const root = $("hourly");
+      root.innerHTML = "";
+      if (!hourly || !hourly.time) return;
+      const now = Date.now();
+      hourly.time.forEach((t, i) => {
+        const stamp = new Date(t).getTime();
+        if (stamp < now - 30 * 60 * 1000) return;
+        if (root.children.length >= 8) return;
+        const el = document.createElement("div");
+        el.className = "hour";
+        const hour = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" }).format(new Date(t));
+        el.innerHTML = `<span>${hour}</span><strong>${fmt(hourly.temperature_2m[i], 0)}°</strong><span>${hourly.precipitation_probability[i] ?? "—"}%</span>`;
+        root.appendChild(el);
+      });
+    }
+
+    async function loadWeather(stationFallback) {
+      const url = "https://api.open-meteo.com/v1/forecast?latitude=52.712&longitude=-1.946&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,precipitation&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max&timezone=Europe%2FLondon&wind_speed_unit=mph&forecast_days=1";
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error("Forecast request failed");
+        const data = await res.json();
+        const c = data.current;
+        $("wx-temp").textContent = `${fmt(c.temperature_2m)}°C`;
+        $("wx-feels").textContent = `${fmt(c.apparent_temperature)}°C`;
+        $("wx-wind").textContent = `${fmt(c.wind_speed_10m)} mph`;
+        const hourIndex = Math.max(0, data.hourly.time.findIndex((t) => t.slice(0, 13) === c.time.slice(0, 13)));
+        $("wx-rain").textContent = `${data.hourly.precipitation_probability[hourIndex] ?? data.daily.precipitation_probability_max[0] ?? "—"}%`;
+        $("wx-condition").textContent = `${weatherLabel(c.weather_code)} · humidity ${c.relative_humidity_2m}% · updated ${gbDateTime(c.time)}`;
+        $("wx-day").textContent = `${weatherLabel(data.daily.weather_code[0])}. High ${fmt(data.daily.temperature_2m_max[0])}°C, low ${fmt(data.daily.temperature_2m_min[0])}°C. Rain ${fmt(data.daily.precipitation_sum[0])} mm. Max wind ${fmt(data.daily.wind_speed_10m_max[0])} mph.`;
+        $("weather-source").textContent = "Live forecast from Open-Meteo";
+        renderHourly(data.hourly);
+        renderFlight(beeFlight({
+          temp: c.temperature_2m,
+          wind: c.wind_speed_10m,
+          gust: c.wind_gusts_10m,
+          precip: c.precipitation,
+          rainChance: data.daily.precipitation_probability_max[0],
+          weatherCode: c.weather_code
+        }));
+      } catch (err) {
+        $("weather-source").textContent = "Live forecast unavailable — showing bee-house fallback";
+        if (!stationFallback) {
+          $("wx-condition").innerHTML = `<span class="error">Could not load the Cannock Wood forecast, and no bee-house fallback is available.</span>`;
+          return;
+        }
+        $("wx-temp").textContent = `${fmt(stationFallback.outdoor_temp_c)}°C`;
+        $("wx-feels").textContent = "—";
+        $("wx-wind").textContent = `${fmt(stationFallback.wind_speed_mph)} mph`;
+        $("wx-rain").textContent = stationFallback.rainfall_mm > 0 ? "Rain recorded" : "—";
+        $("wx-condition").textContent = `Last bee-house reading: humidity ${stationFallback.humidity_pct}%, pressure ${fmt(stationFallback.pressure_hpa)} hPa.`;
+        $("wx-day").textContent = "Hourly village forecast needs a network connection. The figures above are the latest garden station reading.";
+        renderFlight(beeFlight({
+          temp: stationFallback.outdoor_temp_c,
+          wind: stationFallback.wind_speed_mph,
+          precip: stationFallback.rainfall_mm
+        }));
+      }
+    }
+
+    function renderStation(data) {
+      const latest = data.weather_station.latest;
+      $("st-temp").textContent = `${fmt(latest.outdoor_temp_c)}°C`;
+      $("st-hum").textContent = `${latest.humidity_pct}%`;
+      $("st-press").textContent = `${fmt(latest.pressure_hpa)} hPa`;
+      $("st-wind").textContent = `${fmt(latest.wind_speed_mph)} mph`;
+      const mode = data.meta.data_mode === "live" ? data.meta.sample_label || "Live bee-house readings" : "Sample / Synthetic Data";
+      $("sample-badge").textContent = mode;
+      $("station-meta").textContent = `${data.meta.station_name} · ${data.meta.location} · last updated ${gbDateTime(data.meta.last_updated)}. Rainfall today ${fmt(latest.rainfall_today_mm ?? latest.rainfall_mm)} mm. Bee-house air ${fmt(latest.bee_house_temp_c)}°C.`;
+    }
+
+    function renderForage(monthIndex) {
+      // FORAGE keys were written with December at 0; MONTHS is January-first.
+      const month = FORAGE[(monthIndex + 1) % 12];
+      $("forage-intro").textContent = `${MONTHS[monthIndex]}: ${month.intro}`;
+      $("plant-grid").innerHTML = month.plants.map((p) => `
+        <article class="card plant-card">
+          <h3>${p.name}</h3>
+          <p class="muted" style="margin-top:0;"><em>${p.latin}</em></p>
+          <p class="value-pill">${p.value}</p>
+          <p><span class="swatch" style="background:${p.pollen}"></span> Pollen colour</p>
+          <p class="muted">${p.note}</p>
+        </article>
+      `).join("");
+      [...$("month-row").children].forEach((btn, i) => btn.setAttribute("aria-pressed", String(i === monthIndex)));
+    }
+
+    function setupMonths() {
+      const now = new Date();
+      const current = Number(new Intl.DateTimeFormat("en-GB", { month: "numeric", timeZone: "Europe/London" }).format(now)) - 1;
+      $("month-row").innerHTML = MONTHS.map((name, i) => `<button type="button" data-month="${i}">${name.slice(0, 3)}</button>`).join("");
+      $("month-row").addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        renderForage(Number(btn.dataset.month));
+      });
+      renderForage(current);
+    }
+
+    async function loadStation() {
+      const res = await fetch("./data.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("Could not load data.json");
+      return res.json();
+    }
+
+    document.querySelector(".menu-toggle").addEventListener("click", (e) => {
+      const nav = $("site-nav");
+      const open = nav.classList.toggle("open");
+      e.currentTarget.setAttribute("aria-expanded", String(open));
+    });
+
+    setupMonths();
+    loadStation()
+      .then((data) => {
+        renderStation(data);
+        return loadWeather(data.weather_station.latest);
+      })
+      .catch((err) => {
+        $("station-meta").innerHTML = `<span class="error">Could not load ./data.json. Serve this folder over HTTP so the bee-house readings can be read.</span>`;
+        loadWeather(null);
+      });
+  </script>
+</body>
+</html>

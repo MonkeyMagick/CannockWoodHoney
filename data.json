@@ -1,0 +1,3232 @@
+{
+  "meta": {
+    "site_name": "Cannock Wood Honey",
+    "station_name": "Cannock Wood Bee House",
+    "location": "Cannock Wood, Staffordshire",
+    "latitude": 52.712,
+    "longitude": -1.946,
+    "timezone": "Europe/London",
+    "last_updated": "2026-12-19T06:00:00+00:00",
+    "data_mode": "synthetic",
+    "sample_label": "Sample / Synthetic Data",
+    "notes": "Replace data_mode with live when the bee-house Android device begins pushing real readings."
+  },
+  "weather_station": {
+    "units": {
+      "outdoor_temp_c": "°C",
+      "humidity_pct": "%",
+      "pressure_hpa": "hPa",
+      "wind_speed_mph": "mph",
+      "rainfall_mm": "mm",
+      "bee_house_temp_c": "°C"
+    },
+    "latest": {
+      "timestamp": "2026-12-19T06:00:00+00:00",
+      "outdoor_temp_c": 4.5,
+      "humidity_pct": 94,
+      "pressure_hpa": 1014.8,
+      "wind_speed_mph": 8.7,
+      "rainfall_mm": 0.0,
+      "bee_house_temp_c": 6.2,
+      "rainfall_today_mm": 2.0
+    },
+    "readings_15min": [
+      {
+        "timestamp": "2026-12-18T06:15:00+00:00",
+        "outdoor_temp_c": 4.4,
+        "humidity_pct": 95,
+        "pressure_hpa": 1014.9,
+        "wind_speed_mph": 7.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.2
+      },
+      {
+        "timestamp": "2026-12-18T06:30:00+00:00",
+        "outdoor_temp_c": 4.6,
+        "humidity_pct": 95,
+        "pressure_hpa": 1014.8,
+        "wind_speed_mph": 7.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.4
+      },
+      {
+        "timestamp": "2026-12-18T06:45:00+00:00",
+        "outdoor_temp_c": 4.8,
+        "humidity_pct": 94,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 9.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.4
+      },
+      {
+        "timestamp": "2026-12-18T07:00:00+00:00",
+        "outdoor_temp_c": 5.1,
+        "humidity_pct": 93,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 9.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.1
+      },
+      {
+        "timestamp": "2026-12-18T07:15:00+00:00",
+        "outdoor_temp_c": 5.1,
+        "humidity_pct": 92,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 9.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.0
+      },
+      {
+        "timestamp": "2026-12-18T07:30:00+00:00",
+        "outdoor_temp_c": 5.3,
+        "humidity_pct": 93,
+        "pressure_hpa": 1014.7,
+        "wind_speed_mph": 9.9,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.1
+      },
+      {
+        "timestamp": "2026-12-18T07:45:00+00:00",
+        "outdoor_temp_c": 5.7,
+        "humidity_pct": 93,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 9.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.5
+      },
+      {
+        "timestamp": "2026-12-18T08:00:00+00:00",
+        "outdoor_temp_c": 5.5,
+        "humidity_pct": 91,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 9.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.3
+      },
+      {
+        "timestamp": "2026-12-18T08:15:00+00:00",
+        "outdoor_temp_c": 6.0,
+        "humidity_pct": 92,
+        "pressure_hpa": 1014.5,
+        "wind_speed_mph": 10.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.6
+      },
+      {
+        "timestamp": "2026-12-18T08:30:00+00:00",
+        "outdoor_temp_c": 6.1,
+        "humidity_pct": 90,
+        "pressure_hpa": 1014.7,
+        "wind_speed_mph": 10.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.0
+      },
+      {
+        "timestamp": "2026-12-18T08:45:00+00:00",
+        "outdoor_temp_c": 6.3,
+        "humidity_pct": 90,
+        "pressure_hpa": 1014.5,
+        "wind_speed_mph": 9.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.1
+      },
+      {
+        "timestamp": "2026-12-18T09:00:00+00:00",
+        "outdoor_temp_c": 6.3,
+        "humidity_pct": 90,
+        "pressure_hpa": 1014.4,
+        "wind_speed_mph": 9.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.0
+      },
+      {
+        "timestamp": "2026-12-18T09:15:00+00:00",
+        "outdoor_temp_c": 6.6,
+        "humidity_pct": 90,
+        "pressure_hpa": 1014.4,
+        "wind_speed_mph": 11.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.4
+      },
+      {
+        "timestamp": "2026-12-18T09:30:00+00:00",
+        "outdoor_temp_c": 6.8,
+        "humidity_pct": 89,
+        "pressure_hpa": 1014.5,
+        "wind_speed_mph": 10.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.8
+      },
+      {
+        "timestamp": "2026-12-18T09:45:00+00:00",
+        "outdoor_temp_c": 6.8,
+        "humidity_pct": 89,
+        "pressure_hpa": 1014.4,
+        "wind_speed_mph": 9.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.7
+      },
+      {
+        "timestamp": "2026-12-18T10:00:00+00:00",
+        "outdoor_temp_c": 6.9,
+        "humidity_pct": 90,
+        "pressure_hpa": 1014.5,
+        "wind_speed_mph": 9.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.6
+      },
+      {
+        "timestamp": "2026-12-18T10:15:00+00:00",
+        "outdoor_temp_c": 6.8,
+        "humidity_pct": 90,
+        "pressure_hpa": 1014.5,
+        "wind_speed_mph": 11.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.7
+      },
+      {
+        "timestamp": "2026-12-18T10:30:00+00:00",
+        "outdoor_temp_c": 6.9,
+        "humidity_pct": 89,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 9.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.7
+      },
+      {
+        "timestamp": "2026-12-18T10:45:00+00:00",
+        "outdoor_temp_c": 7.4,
+        "humidity_pct": 89,
+        "pressure_hpa": 1014.7,
+        "wind_speed_mph": 11.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T11:00:00+00:00",
+        "outdoor_temp_c": 7.1,
+        "humidity_pct": 88,
+        "pressure_hpa": 1014.8,
+        "wind_speed_mph": 12.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.1
+      },
+      {
+        "timestamp": "2026-12-18T11:15:00+00:00",
+        "outdoor_temp_c": 7.2,
+        "humidity_pct": 89,
+        "pressure_hpa": 1014.9,
+        "wind_speed_mph": 9.9,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.1
+      },
+      {
+        "timestamp": "2026-12-18T11:30:00+00:00",
+        "outdoor_temp_c": 7.3,
+        "humidity_pct": 89,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.5,
+        "rainfall_mm": 0.2,
+        "bee_house_temp_c": 9.1
+      },
+      {
+        "timestamp": "2026-12-18T11:45:00+00:00",
+        "outdoor_temp_c": 7.2,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.7,
+        "rainfall_mm": 0.3,
+        "bee_house_temp_c": 9.1
+      },
+      {
+        "timestamp": "2026-12-18T12:00:00+00:00",
+        "outdoor_temp_c": 7.5,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.2
+      },
+      {
+        "timestamp": "2026-12-18T12:15:00+00:00",
+        "outdoor_temp_c": 7.5,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.4
+      },
+      {
+        "timestamp": "2026-12-18T12:30:00+00:00",
+        "outdoor_temp_c": 7.4,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 10.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T12:45:00+00:00",
+        "outdoor_temp_c": 7.7,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 9.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.4
+      },
+      {
+        "timestamp": "2026-12-18T13:00:00+00:00",
+        "outdoor_temp_c": 7.3,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.2,
+        "wind_speed_mph": 10.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.1
+      },
+      {
+        "timestamp": "2026-12-18T13:15:00+00:00",
+        "outdoor_temp_c": 7.5,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.3,
+        "wind_speed_mph": 9.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T13:30:00+00:00",
+        "outdoor_temp_c": 7.4,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.3,
+        "wind_speed_mph": 8.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.0
+      },
+      {
+        "timestamp": "2026-12-18T13:45:00+00:00",
+        "outdoor_temp_c": 7.3,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.4,
+        "wind_speed_mph": 9.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.2
+      },
+      {
+        "timestamp": "2026-12-18T14:00:00+00:00",
+        "outdoor_temp_c": 7.4,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.4,
+        "wind_speed_mph": 7.4,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.0
+      },
+      {
+        "timestamp": "2026-12-18T14:15:00+00:00",
+        "outdoor_temp_c": 7.6,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.6,
+        "wind_speed_mph": 7.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T14:30:00+00:00",
+        "outdoor_temp_c": 7.3,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.7,
+        "wind_speed_mph": 8.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T14:45:00+00:00",
+        "outdoor_temp_c": 7.3,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.7,
+        "wind_speed_mph": 7.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.0
+      },
+      {
+        "timestamp": "2026-12-18T15:00:00+00:00",
+        "outdoor_temp_c": 7.6,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.6,
+        "wind_speed_mph": 6.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T15:15:00+00:00",
+        "outdoor_temp_c": 7.4,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.7,
+        "wind_speed_mph": 6.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T15:30:00+00:00",
+        "outdoor_temp_c": 7.5,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.6,
+        "wind_speed_mph": 6.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T15:45:00+00:00",
+        "outdoor_temp_c": 7.2,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.7,
+        "wind_speed_mph": 6.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.9
+      },
+      {
+        "timestamp": "2026-12-18T16:00:00+00:00",
+        "outdoor_temp_c": 7.2,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.7,
+        "wind_speed_mph": 7.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.9
+      },
+      {
+        "timestamp": "2026-12-18T16:15:00+00:00",
+        "outdoor_temp_c": 7.4,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.9,
+        "wind_speed_mph": 7.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 9.3
+      },
+      {
+        "timestamp": "2026-12-18T16:30:00+00:00",
+        "outdoor_temp_c": 7.0,
+        "humidity_pct": 86,
+        "pressure_hpa": 1015.7,
+        "wind_speed_mph": 7.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.8
+      },
+      {
+        "timestamp": "2026-12-18T16:45:00+00:00",
+        "outdoor_temp_c": 6.9,
+        "humidity_pct": 89,
+        "pressure_hpa": 1015.6,
+        "wind_speed_mph": 5.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.5
+      },
+      {
+        "timestamp": "2026-12-18T17:00:00+00:00",
+        "outdoor_temp_c": 7.1,
+        "humidity_pct": 87,
+        "pressure_hpa": 1015.4,
+        "wind_speed_mph": 5.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.9
+      },
+      {
+        "timestamp": "2026-12-18T17:15:00+00:00",
+        "outdoor_temp_c": 6.9,
+        "humidity_pct": 88,
+        "pressure_hpa": 1015.5,
+        "wind_speed_mph": 4.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.8
+      },
+      {
+        "timestamp": "2026-12-18T17:30:00+00:00",
+        "outdoor_temp_c": 6.8,
+        "humidity_pct": 90,
+        "pressure_hpa": 1015.4,
+        "wind_speed_mph": 4.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.8
+      },
+      {
+        "timestamp": "2026-12-18T17:45:00+00:00",
+        "outdoor_temp_c": 7.0,
+        "humidity_pct": 89,
+        "pressure_hpa": 1015.3,
+        "wind_speed_mph": 4.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.6
+      },
+      {
+        "timestamp": "2026-12-18T18:00:00+00:00",
+        "outdoor_temp_c": 6.9,
+        "humidity_pct": 89,
+        "pressure_hpa": 1015.2,
+        "wind_speed_mph": 5.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.9
+      },
+      {
+        "timestamp": "2026-12-18T18:15:00+00:00",
+        "outdoor_temp_c": 6.4,
+        "humidity_pct": 91,
+        "pressure_hpa": 1015.3,
+        "wind_speed_mph": 5.9,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.2
+      },
+      {
+        "timestamp": "2026-12-18T18:30:00+00:00",
+        "outdoor_temp_c": 6.4,
+        "humidity_pct": 90,
+        "pressure_hpa": 1015.3,
+        "wind_speed_mph": 3.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.2
+      },
+      {
+        "timestamp": "2026-12-18T18:45:00+00:00",
+        "outdoor_temp_c": 6.4,
+        "humidity_pct": 90,
+        "pressure_hpa": 1015.3,
+        "wind_speed_mph": 3.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.4
+      },
+      {
+        "timestamp": "2026-12-18T19:00:00+00:00",
+        "outdoor_temp_c": 6.2,
+        "humidity_pct": 91,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 5.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.0
+      },
+      {
+        "timestamp": "2026-12-18T19:15:00+00:00",
+        "outdoor_temp_c": 6.1,
+        "humidity_pct": 90,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 4.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.1
+      },
+      {
+        "timestamp": "2026-12-18T19:30:00+00:00",
+        "outdoor_temp_c": 6.2,
+        "humidity_pct": 91,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 4.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 8.1
+      },
+      {
+        "timestamp": "2026-12-18T19:45:00+00:00",
+        "outdoor_temp_c": 6.1,
+        "humidity_pct": 90,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 3.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.8
+      },
+      {
+        "timestamp": "2026-12-18T20:00:00+00:00",
+        "outdoor_temp_c": 5.9,
+        "humidity_pct": 92,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 4.9,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.5
+      },
+      {
+        "timestamp": "2026-12-18T20:15:00+00:00",
+        "outdoor_temp_c": 5.5,
+        "humidity_pct": 93,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 4.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.2
+      },
+      {
+        "timestamp": "2026-12-18T20:30:00+00:00",
+        "outdoor_temp_c": 5.5,
+        "humidity_pct": 93,
+        "pressure_hpa": 1015.2,
+        "wind_speed_mph": 3.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.3
+      },
+      {
+        "timestamp": "2026-12-18T20:45:00+00:00",
+        "outdoor_temp_c": 5.1,
+        "humidity_pct": 94,
+        "pressure_hpa": 1015.2,
+        "wind_speed_mph": 3.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.1
+      },
+      {
+        "timestamp": "2026-12-18T21:00:00+00:00",
+        "outdoor_temp_c": 5.2,
+        "humidity_pct": 92,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 4.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 7.2
+      },
+      {
+        "timestamp": "2026-12-18T21:15:00+00:00",
+        "outdoor_temp_c": 4.9,
+        "humidity_pct": 94,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 5.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.8
+      },
+      {
+        "timestamp": "2026-12-18T21:30:00+00:00",
+        "outdoor_temp_c": 4.5,
+        "humidity_pct": 93,
+        "pressure_hpa": 1014.8,
+        "wind_speed_mph": 5.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.5
+      },
+      {
+        "timestamp": "2026-12-18T21:45:00+00:00",
+        "outdoor_temp_c": 4.6,
+        "humidity_pct": 95,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 6.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.4
+      },
+      {
+        "timestamp": "2026-12-18T22:00:00+00:00",
+        "outdoor_temp_c": 4.1,
+        "humidity_pct": 94,
+        "pressure_hpa": 1014.5,
+        "wind_speed_mph": 6.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.9
+      },
+      {
+        "timestamp": "2026-12-18T22:15:00+00:00",
+        "outdoor_temp_c": 4.1,
+        "humidity_pct": 96,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 5.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.1
+      },
+      {
+        "timestamp": "2026-12-18T22:30:00+00:00",
+        "outdoor_temp_c": 4.0,
+        "humidity_pct": 95,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 6.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.6
+      },
+      {
+        "timestamp": "2026-12-18T22:45:00+00:00",
+        "outdoor_temp_c": 3.6,
+        "humidity_pct": 95,
+        "pressure_hpa": 1014.7,
+        "wind_speed_mph": 6.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.5
+      },
+      {
+        "timestamp": "2026-12-18T23:00:00+00:00",
+        "outdoor_temp_c": 3.6,
+        "humidity_pct": 96,
+        "pressure_hpa": 1014.9,
+        "wind_speed_mph": 7.4,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.6
+      },
+      {
+        "timestamp": "2026-12-18T23:15:00+00:00",
+        "outdoor_temp_c": 3.3,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 7.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.2
+      },
+      {
+        "timestamp": "2026-12-18T23:30:00+00:00",
+        "outdoor_temp_c": 3.1,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 8.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.2
+      },
+      {
+        "timestamp": "2026-12-18T23:45:00+00:00",
+        "outdoor_temp_c": 3.2,
+        "humidity_pct": 96,
+        "pressure_hpa": 1015.2,
+        "wind_speed_mph": 7.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.0
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00+00:00",
+        "outdoor_temp_c": 2.9,
+        "humidity_pct": 96,
+        "pressure_hpa": 1015.2,
+        "wind_speed_mph": 8.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.8
+      },
+      {
+        "timestamp": "2026-12-19T00:15:00+00:00",
+        "outdoor_temp_c": 3.1,
+        "humidity_pct": 96,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 8.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.9
+      },
+      {
+        "timestamp": "2026-12-19T00:30:00+00:00",
+        "outdoor_temp_c": 2.9,
+        "humidity_pct": 98,
+        "pressure_hpa": 1014.9,
+        "wind_speed_mph": 8.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.8
+      },
+      {
+        "timestamp": "2026-12-19T00:45:00+00:00",
+        "outdoor_temp_c": 2.7,
+        "humidity_pct": 98,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 10.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.6
+      },
+      {
+        "timestamp": "2026-12-19T01:00:00+00:00",
+        "outdoor_temp_c": 2.6,
+        "humidity_pct": 98,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.4
+      },
+      {
+        "timestamp": "2026-12-19T01:15:00+00:00",
+        "outdoor_temp_c": 2.7,
+        "humidity_pct": 98,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 8.5,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.6
+      },
+      {
+        "timestamp": "2026-12-19T01:30:00+00:00",
+        "outdoor_temp_c": 2.9,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 8.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.6
+      },
+      {
+        "timestamp": "2026-12-19T01:45:00+00:00",
+        "outdoor_temp_c": 2.6,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.2
+      },
+      {
+        "timestamp": "2026-12-19T02:00:00+00:00",
+        "outdoor_temp_c": 2.4,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 10.0,
+        "rainfall_mm": 0.6,
+        "bee_house_temp_c": 4.5
+      },
+      {
+        "timestamp": "2026-12-19T02:15:00+00:00",
+        "outdoor_temp_c": 2.9,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.2,
+        "rainfall_mm": 0.4,
+        "bee_house_temp_c": 4.9
+      },
+      {
+        "timestamp": "2026-12-19T02:30:00+00:00",
+        "outdoor_temp_c": 2.5,
+        "humidity_pct": 98,
+        "pressure_hpa": 1014.9,
+        "wind_speed_mph": 11.3,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 4.4
+      },
+      {
+        "timestamp": "2026-12-19T02:45:00+00:00",
+        "outdoor_temp_c": 2.9,
+        "humidity_pct": 98,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 11.6,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.0
+      },
+      {
+        "timestamp": "2026-12-19T03:00:00+00:00",
+        "outdoor_temp_c": 2.9,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 10.3,
+        "rainfall_mm": 0.5,
+        "bee_house_temp_c": 4.5
+      },
+      {
+        "timestamp": "2026-12-19T03:15:00+00:00",
+        "outdoor_temp_c": 3.0,
+        "humidity_pct": 98,
+        "pressure_hpa": 1015.1,
+        "wind_speed_mph": 10.4,
+        "rainfall_mm": 0.5,
+        "bee_house_temp_c": 4.7
+      },
+      {
+        "timestamp": "2026-12-19T03:30:00+00:00",
+        "outdoor_temp_c": 3.2,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 11.4,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.1
+      },
+      {
+        "timestamp": "2026-12-19T03:45:00+00:00",
+        "outdoor_temp_c": 3.2,
+        "humidity_pct": 95,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 9.8,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.2
+      },
+      {
+        "timestamp": "2026-12-19T04:00:00+00:00",
+        "outdoor_temp_c": 3.2,
+        "humidity_pct": 96,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 11.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.2
+      },
+      {
+        "timestamp": "2026-12-19T04:15:00+00:00",
+        "outdoor_temp_c": 3.3,
+        "humidity_pct": 96,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 10.2,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.3
+      },
+      {
+        "timestamp": "2026-12-19T04:30:00+00:00",
+        "outdoor_temp_c": 3.7,
+        "humidity_pct": 97,
+        "pressure_hpa": 1015.0,
+        "wind_speed_mph": 11.1,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.7
+      },
+      {
+        "timestamp": "2026-12-19T04:45:00+00:00",
+        "outdoor_temp_c": 3.7,
+        "humidity_pct": 97,
+        "pressure_hpa": 1014.9,
+        "wind_speed_mph": 11.4,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.7
+      },
+      {
+        "timestamp": "2026-12-19T05:00:00+00:00",
+        "outdoor_temp_c": 3.7,
+        "humidity_pct": 97,
+        "pressure_hpa": 1014.8,
+        "wind_speed_mph": 11.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.6
+      },
+      {
+        "timestamp": "2026-12-19T05:15:00+00:00",
+        "outdoor_temp_c": 4.1,
+        "humidity_pct": 94,
+        "pressure_hpa": 1014.8,
+        "wind_speed_mph": 11.4,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 5.9
+      },
+      {
+        "timestamp": "2026-12-19T05:30:00+00:00",
+        "outdoor_temp_c": 4.2,
+        "humidity_pct": 94,
+        "pressure_hpa": 1014.6,
+        "wind_speed_mph": 10.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.2
+      },
+      {
+        "timestamp": "2026-12-19T05:45:00+00:00",
+        "outdoor_temp_c": 4.4,
+        "humidity_pct": 96,
+        "pressure_hpa": 1014.7,
+        "wind_speed_mph": 11.0,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.4
+      },
+      {
+        "timestamp": "2026-12-19T06:00:00+00:00",
+        "outdoor_temp_c": 4.5,
+        "humidity_pct": 94,
+        "pressure_hpa": 1014.8,
+        "wind_speed_mph": 8.7,
+        "rainfall_mm": 0.0,
+        "bee_house_temp_c": 6.2
+      }
+    ],
+    "daily_values": [
+      {
+        "date": "2026-11-29",
+        "outdoor_temp_c_min": 1.7,
+        "outdoor_temp_c_max": 7.5,
+        "outdoor_temp_c_avg": 4.6,
+        "humidity_pct_avg": 87,
+        "pressure_hpa_avg": 1012.2,
+        "wind_speed_mph_avg": 9.2,
+        "wind_speed_mph_max": 17.5,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 6.5
+      },
+      {
+        "date": "2026-11-30",
+        "outdoor_temp_c_min": 1.5,
+        "outdoor_temp_c_max": 6.6,
+        "outdoor_temp_c_avg": 4.0,
+        "humidity_pct_avg": 88,
+        "pressure_hpa_avg": 1014.4,
+        "wind_speed_mph_avg": 8.8,
+        "wind_speed_mph_max": 14.7,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 5.9
+      },
+      {
+        "date": "2026-12-01",
+        "outdoor_temp_c_min": 1.9,
+        "outdoor_temp_c_max": 6.8,
+        "outdoor_temp_c_avg": 4.3,
+        "humidity_pct_avg": 84,
+        "pressure_hpa_avg": 1014.8,
+        "wind_speed_mph_avg": 8.2,
+        "wind_speed_mph_max": 14.2,
+        "rainfall_mm_total": 3.3,
+        "bee_house_temp_c_avg": 6.2
+      },
+      {
+        "date": "2026-12-02",
+        "outdoor_temp_c_min": 3.0,
+        "outdoor_temp_c_max": 7.8,
+        "outdoor_temp_c_avg": 5.4,
+        "humidity_pct_avg": 87,
+        "pressure_hpa_avg": 1015.6,
+        "wind_speed_mph_avg": 8.2,
+        "wind_speed_mph_max": 15.5,
+        "rainfall_mm_total": 2.6,
+        "bee_house_temp_c_avg": 7.3
+      },
+      {
+        "date": "2026-12-03",
+        "outdoor_temp_c_min": 2.9,
+        "outdoor_temp_c_max": 8.6,
+        "outdoor_temp_c_avg": 5.8,
+        "humidity_pct_avg": 83,
+        "pressure_hpa_avg": 1016.1,
+        "wind_speed_mph_avg": 6.9,
+        "wind_speed_mph_max": 11.5,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 7.7
+      },
+      {
+        "date": "2026-12-04",
+        "outdoor_temp_c_min": 2.8,
+        "outdoor_temp_c_max": 7.6,
+        "outdoor_temp_c_avg": 5.2,
+        "humidity_pct_avg": 83,
+        "pressure_hpa_avg": 1018.4,
+        "wind_speed_mph_avg": 5.7,
+        "wind_speed_mph_max": 11.9,
+        "rainfall_mm_total": 0.3,
+        "bee_house_temp_c_avg": 7.1
+      },
+      {
+        "date": "2026-12-05",
+        "outdoor_temp_c_min": 3.2,
+        "outdoor_temp_c_max": 8.1,
+        "outdoor_temp_c_avg": 5.7,
+        "humidity_pct_avg": 84,
+        "pressure_hpa_avg": 1017.9,
+        "wind_speed_mph_avg": 4.9,
+        "wind_speed_mph_max": 9.5,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 7.6
+      },
+      {
+        "date": "2026-12-06",
+        "outdoor_temp_c_min": 2.5,
+        "outdoor_temp_c_max": 7.5,
+        "outdoor_temp_c_avg": 5.0,
+        "humidity_pct_avg": 85,
+        "pressure_hpa_avg": 1017.5,
+        "wind_speed_mph_avg": 4.0,
+        "wind_speed_mph_max": 8,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 6.9
+      },
+      {
+        "date": "2026-12-07",
+        "outdoor_temp_c_min": 2.1,
+        "outdoor_temp_c_max": 7.2,
+        "outdoor_temp_c_avg": 4.7,
+        "humidity_pct_avg": 86,
+        "pressure_hpa_avg": 1016.3,
+        "wind_speed_mph_avg": 4.8,
+        "wind_speed_mph_max": 8,
+        "rainfall_mm_total": 1.3,
+        "bee_house_temp_c_avg": 6.6
+      },
+      {
+        "date": "2026-12-08",
+        "outdoor_temp_c_min": 1.6,
+        "outdoor_temp_c_max": 6.3,
+        "outdoor_temp_c_avg": 4.0,
+        "humidity_pct_avg": 87,
+        "pressure_hpa_avg": 1016.3,
+        "wind_speed_mph_avg": 4.5,
+        "wind_speed_mph_max": 8.2,
+        "rainfall_mm_total": 4.9,
+        "bee_house_temp_c_avg": 5.8
+      },
+      {
+        "date": "2026-12-09",
+        "outdoor_temp_c_min": 1.3,
+        "outdoor_temp_c_max": 6.2,
+        "outdoor_temp_c_avg": 3.8,
+        "humidity_pct_avg": 89,
+        "pressure_hpa_avg": 1015.7,
+        "wind_speed_mph_avg": 4.9,
+        "wind_speed_mph_max": 8.9,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 5.7
+      },
+      {
+        "date": "2026-12-10",
+        "outdoor_temp_c_min": 0.2,
+        "outdoor_temp_c_max": 5.5,
+        "outdoor_temp_c_avg": 2.9,
+        "humidity_pct_avg": 87,
+        "pressure_hpa_avg": 1013.1,
+        "wind_speed_mph_avg": 4.6,
+        "wind_speed_mph_max": 9.8,
+        "rainfall_mm_total": 0.8,
+        "bee_house_temp_c_avg": 4.8
+      },
+      {
+        "date": "2026-12-11",
+        "outdoor_temp_c_min": 0.1,
+        "outdoor_temp_c_max": 4.9,
+        "outdoor_temp_c_avg": 2.5,
+        "humidity_pct_avg": 89,
+        "pressure_hpa_avg": 1012.3,
+        "wind_speed_mph_avg": 5.3,
+        "wind_speed_mph_max": 11.7,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 4.4
+      },
+      {
+        "date": "2026-12-12",
+        "outdoor_temp_c_min": 0.2,
+        "outdoor_temp_c_max": 5.9,
+        "outdoor_temp_c_avg": 3.1,
+        "humidity_pct_avg": 90,
+        "pressure_hpa_avg": 1011.9,
+        "wind_speed_mph_avg": 7.3,
+        "wind_speed_mph_max": 13.4,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 5.0
+      },
+      {
+        "date": "2026-12-13",
+        "outdoor_temp_c_min": -1.1,
+        "outdoor_temp_c_max": 3.7,
+        "outdoor_temp_c_avg": 1.3,
+        "humidity_pct_avg": 93,
+        "pressure_hpa_avg": 1008.8,
+        "wind_speed_mph_avg": 8.4,
+        "wind_speed_mph_max": 14.9,
+        "rainfall_mm_total": 1.9,
+        "bee_house_temp_c_avg": 3.2
+      },
+      {
+        "date": "2026-12-14",
+        "outdoor_temp_c_min": -0.2,
+        "outdoor_temp_c_max": 5.1,
+        "outdoor_temp_c_avg": 2.4,
+        "humidity_pct_avg": 89,
+        "pressure_hpa_avg": 1009.6,
+        "wind_speed_mph_avg": 9.1,
+        "wind_speed_mph_max": 16.7,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 4.3
+      },
+      {
+        "date": "2026-12-15",
+        "outdoor_temp_c_min": -0.9,
+        "outdoor_temp_c_max": 4.2,
+        "outdoor_temp_c_avg": 1.7,
+        "humidity_pct_avg": 91,
+        "pressure_hpa_avg": 1006.5,
+        "wind_speed_mph_avg": 8.6,
+        "wind_speed_mph_max": 16.6,
+        "rainfall_mm_total": 0.8,
+        "bee_house_temp_c_avg": 3.5
+      },
+      {
+        "date": "2026-12-16",
+        "outdoor_temp_c_min": -0.7,
+        "outdoor_temp_c_max": 5.1,
+        "outdoor_temp_c_avg": 2.2,
+        "humidity_pct_avg": 90,
+        "pressure_hpa_avg": 1006.5,
+        "wind_speed_mph_avg": 9.4,
+        "wind_speed_mph_max": 16.6,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 4.1
+      },
+      {
+        "date": "2026-12-17",
+        "outdoor_temp_c_min": -0.2,
+        "outdoor_temp_c_max": 5.6,
+        "outdoor_temp_c_avg": 2.7,
+        "humidity_pct_avg": 90,
+        "pressure_hpa_avg": 1006.0,
+        "wind_speed_mph_avg": 8.1,
+        "wind_speed_mph_max": 15.2,
+        "rainfall_mm_total": 4.5,
+        "bee_house_temp_c_avg": 4.6
+      },
+      {
+        "date": "2026-12-18",
+        "outdoor_temp_c_min": 0.8,
+        "outdoor_temp_c_max": 6.6,
+        "outdoor_temp_c_avg": 3.7,
+        "humidity_pct_avg": 87,
+        "pressure_hpa_avg": 1005.3,
+        "wind_speed_mph_avg": 7.9,
+        "wind_speed_mph_max": 16.4,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 5.6
+      },
+      {
+        "date": "2026-12-19",
+        "outdoor_temp_c_min": 0.9,
+        "outdoor_temp_c_max": 5.6,
+        "outdoor_temp_c_avg": 3.2,
+        "humidity_pct_avg": 90,
+        "pressure_hpa_avg": 1005.7,
+        "wind_speed_mph_avg": 7.7,
+        "wind_speed_mph_max": 14.4,
+        "rainfall_mm_total": 0.0,
+        "bee_house_temp_c_avg": 5.2
+      }
+    ]
+  },
+  "hives": [
+    {
+      "id": "hive-1",
+      "name": "Hive 1 — Chase Edge",
+      "location_note": "Woodland edge facing Cannock Chase",
+      "latest": {
+        "timestamp": "2026-12-19T06:00:00+00:00",
+        "hive_temp_c": 24.6,
+        "sound_db": 41.4,
+        "buzz_hz": 152,
+        "activity_level": 12,
+        "hive_weight_kg": 31.78,
+        "status": "calm_cluster"
+      },
+      "readings_15min": [
+        {
+          "timestamp": "2026-12-18T06:15:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 41.1,
+          "buzz_hz": 149,
+          "activity_level": 13,
+          "hive_weight_kg": 31.98
+        },
+        {
+          "timestamp": "2026-12-18T06:30:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 41.0,
+          "buzz_hz": 149,
+          "activity_level": 12,
+          "hive_weight_kg": 31.98
+        },
+        {
+          "timestamp": "2026-12-18T06:45:00+00:00",
+          "hive_temp_c": 24.7,
+          "sound_db": 40.8,
+          "buzz_hz": 147,
+          "activity_level": 12,
+          "hive_weight_kg": 31.97
+        },
+        {
+          "timestamp": "2026-12-18T07:00:00+00:00",
+          "hive_temp_c": 24.7,
+          "sound_db": 44.2,
+          "buzz_hz": 159,
+          "activity_level": 10,
+          "hive_weight_kg": 31.97
+        },
+        {
+          "timestamp": "2026-12-18T07:15:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 44.5,
+          "buzz_hz": 163,
+          "activity_level": 13,
+          "hive_weight_kg": 31.97
+        },
+        {
+          "timestamp": "2026-12-18T07:30:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 45.1,
+          "buzz_hz": 159,
+          "activity_level": 13,
+          "hive_weight_kg": 31.97
+        },
+        {
+          "timestamp": "2026-12-18T07:45:00+00:00",
+          "hive_temp_c": 24.7,
+          "sound_db": 44.4,
+          "buzz_hz": 159,
+          "activity_level": 13,
+          "hive_weight_kg": 31.97
+        },
+        {
+          "timestamp": "2026-12-18T08:00:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 43.4,
+          "buzz_hz": 159,
+          "activity_level": 10,
+          "hive_weight_kg": 31.96
+        },
+        {
+          "timestamp": "2026-12-18T08:15:00+00:00",
+          "hive_temp_c": 24.7,
+          "sound_db": 44.6,
+          "buzz_hz": 162,
+          "activity_level": 10,
+          "hive_weight_kg": 31.96
+        },
+        {
+          "timestamp": "2026-12-18T08:30:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 47.5,
+          "buzz_hz": 177,
+          "activity_level": 25,
+          "hive_weight_kg": 31.96
+        },
+        {
+          "timestamp": "2026-12-18T08:45:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 47.3,
+          "buzz_hz": 179,
+          "activity_level": 26,
+          "hive_weight_kg": 31.96
+        },
+        {
+          "timestamp": "2026-12-18T09:00:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 48.0,
+          "buzz_hz": 180,
+          "activity_level": 27,
+          "hive_weight_kg": 31.95
+        },
+        {
+          "timestamp": "2026-12-18T09:15:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 46.1,
+          "buzz_hz": 171,
+          "activity_level": 24,
+          "hive_weight_kg": 31.95
+        },
+        {
+          "timestamp": "2026-12-18T09:30:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.6,
+          "buzz_hz": 181,
+          "activity_level": 27,
+          "hive_weight_kg": 31.95
+        },
+        {
+          "timestamp": "2026-12-18T09:45:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 47.7,
+          "buzz_hz": 178,
+          "activity_level": 26,
+          "hive_weight_kg": 31.95
+        },
+        {
+          "timestamp": "2026-12-18T10:00:00+00:00",
+          "hive_temp_c": 25.1,
+          "sound_db": 46.8,
+          "buzz_hz": 171,
+          "activity_level": 24,
+          "hive_weight_kg": 31.95
+        },
+        {
+          "timestamp": "2026-12-18T10:15:00+00:00",
+          "hive_temp_c": 25.1,
+          "sound_db": 46.5,
+          "buzz_hz": 176,
+          "activity_level": 24,
+          "hive_weight_kg": 31.94
+        },
+        {
+          "timestamp": "2026-12-18T10:30:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.6,
+          "buzz_hz": 174,
+          "activity_level": 27,
+          "hive_weight_kg": 31.94
+        },
+        {
+          "timestamp": "2026-12-18T10:45:00+00:00",
+          "hive_temp_c": 25.1,
+          "sound_db": 47.4,
+          "buzz_hz": 179,
+          "activity_level": 26,
+          "hive_weight_kg": 31.94
+        },
+        {
+          "timestamp": "2026-12-18T11:00:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 48.1,
+          "buzz_hz": 181,
+          "activity_level": 27,
+          "hive_weight_kg": 31.94
+        },
+        {
+          "timestamp": "2026-12-18T11:15:00+00:00",
+          "hive_temp_c": 25.1,
+          "sound_db": 47.9,
+          "buzz_hz": 178,
+          "activity_level": 28,
+          "hive_weight_kg": 31.94
+        },
+        {
+          "timestamp": "2026-12-18T11:30:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.1,
+          "buzz_hz": 174,
+          "activity_level": 25,
+          "hive_weight_kg": 31.93
+        },
+        {
+          "timestamp": "2026-12-18T11:45:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 48.0,
+          "buzz_hz": 181,
+          "activity_level": 27,
+          "hive_weight_kg": 31.93
+        },
+        {
+          "timestamp": "2026-12-18T12:00:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.3,
+          "buzz_hz": 181,
+          "activity_level": 27,
+          "hive_weight_kg": 31.93
+        },
+        {
+          "timestamp": "2026-12-18T12:15:00+00:00",
+          "hive_temp_c": 25.1,
+          "sound_db": 47.6,
+          "buzz_hz": 181,
+          "activity_level": 28,
+          "hive_weight_kg": 31.93
+        },
+        {
+          "timestamp": "2026-12-18T12:30:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.4,
+          "buzz_hz": 175,
+          "activity_level": 26,
+          "hive_weight_kg": 31.93
+        },
+        {
+          "timestamp": "2026-12-18T12:45:00+00:00",
+          "hive_temp_c": 25.2,
+          "sound_db": 47.4,
+          "buzz_hz": 175,
+          "activity_level": 26,
+          "hive_weight_kg": 31.92
+        },
+        {
+          "timestamp": "2026-12-18T13:00:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.1,
+          "buzz_hz": 172,
+          "activity_level": 25,
+          "hive_weight_kg": 31.92
+        },
+        {
+          "timestamp": "2026-12-18T13:15:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 48.5,
+          "buzz_hz": 182,
+          "activity_level": 28,
+          "hive_weight_kg": 31.92
+        },
+        {
+          "timestamp": "2026-12-18T13:30:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 48.0,
+          "buzz_hz": 181,
+          "activity_level": 26,
+          "hive_weight_kg": 31.92
+        },
+        {
+          "timestamp": "2026-12-18T13:45:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.1,
+          "buzz_hz": 178,
+          "activity_level": 27,
+          "hive_weight_kg": 31.92
+        },
+        {
+          "timestamp": "2026-12-18T14:00:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 47.4,
+          "buzz_hz": 181,
+          "activity_level": 29,
+          "hive_weight_kg": 31.91
+        },
+        {
+          "timestamp": "2026-12-18T14:15:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 46.8,
+          "buzz_hz": 176,
+          "activity_level": 27,
+          "hive_weight_kg": 31.91
+        },
+        {
+          "timestamp": "2026-12-18T14:30:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.9,
+          "buzz_hz": 176,
+          "activity_level": 28,
+          "hive_weight_kg": 31.91
+        },
+        {
+          "timestamp": "2026-12-18T14:45:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 47.5,
+          "buzz_hz": 176,
+          "activity_level": 28,
+          "hive_weight_kg": 31.91
+        },
+        {
+          "timestamp": "2026-12-18T15:00:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 47.4,
+          "buzz_hz": 176,
+          "activity_level": 27,
+          "hive_weight_kg": 31.91
+        },
+        {
+          "timestamp": "2026-12-18T15:15:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 47.4,
+          "buzz_hz": 177,
+          "activity_level": 28,
+          "hive_weight_kg": 31.9
+        },
+        {
+          "timestamp": "2026-12-18T15:30:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 47.2,
+          "buzz_hz": 176,
+          "activity_level": 25,
+          "hive_weight_kg": 31.9
+        },
+        {
+          "timestamp": "2026-12-18T15:45:00+00:00",
+          "hive_temp_c": 25.0,
+          "sound_db": 44.1,
+          "buzz_hz": 162,
+          "activity_level": 11,
+          "hive_weight_kg": 31.9
+        },
+        {
+          "timestamp": "2026-12-18T16:00:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 44.0,
+          "buzz_hz": 161,
+          "activity_level": 14,
+          "hive_weight_kg": 31.9
+        },
+        {
+          "timestamp": "2026-12-18T16:15:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 44.7,
+          "buzz_hz": 163,
+          "activity_level": 11,
+          "hive_weight_kg": 31.89
+        },
+        {
+          "timestamp": "2026-12-18T16:30:00+00:00",
+          "hive_temp_c": 24.9,
+          "sound_db": 44.2,
+          "buzz_hz": 158,
+          "activity_level": 13,
+          "hive_weight_kg": 31.89
+        },
+        {
+          "timestamp": "2026-12-18T16:45:00+00:00",
+          "hive_temp_c": 24.7,
+          "sound_db": 43.5,
+          "buzz_hz": 157,
+          "activity_level": 12,
+          "hive_weight_kg": 31.89
+        },
+        {
+          "timestamp": "2026-12-18T17:00:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 43.5,
+          "buzz_hz": 157,
+          "activity_level": 11,
+          "hive_weight_kg": 31.89
+        },
+        {
+          "timestamp": "2026-12-18T17:15:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 41.1,
+          "buzz_hz": 152,
+          "activity_level": 11,
+          "hive_weight_kg": 31.89
+        },
+        {
+          "timestamp": "2026-12-18T17:30:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 41.3,
+          "buzz_hz": 146,
+          "activity_level": 12,
+          "hive_weight_kg": 31.88
+        },
+        {
+          "timestamp": "2026-12-18T17:45:00+00:00",
+          "hive_temp_c": 24.7,
+          "sound_db": 40.3,
+          "buzz_hz": 149,
+          "activity_level": 10,
+          "hive_weight_kg": 31.88
+        },
+        {
+          "timestamp": "2026-12-18T18:00:00+00:00",
+          "hive_temp_c": 24.8,
+          "sound_db": 41.2,
+          "buzz_hz": 149,
+          "activity_level": 12,
+          "hive_weight_kg": 31.88
+        },
+        {
+          "timestamp": "2026-12-18T18:15:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 41.1,
+          "buzz_hz": 147,
+          "activity_level": 14,
+          "hive_weight_kg": 31.88
+        },
+        {
+          "timestamp": "2026-12-18T18:30:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 40.2,
+          "buzz_hz": 146,
+          "activity_level": 11,
+          "hive_weight_kg": 31.88
+        },
+        {
+          "timestamp": "2026-12-18T18:45:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 40.3,
+          "buzz_hz": 151,
+          "activity_level": 13,
+          "hive_weight_kg": 31.87
+        },
+        {
+          "timestamp": "2026-12-18T19:00:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 40.3,
+          "buzz_hz": 147,
+          "activity_level": 12,
+          "hive_weight_kg": 31.87
+        },
+        {
+          "timestamp": "2026-12-18T19:15:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 40.6,
+          "buzz_hz": 148,
+          "activity_level": 13,
+          "hive_weight_kg": 31.87
+        },
+        {
+          "timestamp": "2026-12-18T19:30:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 40.4,
+          "buzz_hz": 152,
+          "activity_level": 12,
+          "hive_weight_kg": 31.87
+        },
+        {
+          "timestamp": "2026-12-18T19:45:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 41.0,
+          "buzz_hz": 147,
+          "activity_level": 11,
+          "hive_weight_kg": 31.87
+        },
+        {
+          "timestamp": "2026-12-18T20:00:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 39.7,
+          "buzz_hz": 151,
+          "activity_level": 11,
+          "hive_weight_kg": 31.86
+        },
+        {
+          "timestamp": "2026-12-18T20:15:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 40.8,
+          "buzz_hz": 151,
+          "activity_level": 13,
+          "hive_weight_kg": 31.86
+        },
+        {
+          "timestamp": "2026-12-18T20:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 40.6,
+          "buzz_hz": 148,
+          "activity_level": 13,
+          "hive_weight_kg": 31.86
+        },
+        {
+          "timestamp": "2026-12-18T20:45:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 41.0,
+          "buzz_hz": 151,
+          "activity_level": 13,
+          "hive_weight_kg": 31.86
+        },
+        {
+          "timestamp": "2026-12-18T21:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.5,
+          "buzz_hz": 153,
+          "activity_level": 12,
+          "hive_weight_kg": 31.86
+        },
+        {
+          "timestamp": "2026-12-18T21:15:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 40.4,
+          "buzz_hz": 149,
+          "activity_level": 11,
+          "hive_weight_kg": 31.85
+        },
+        {
+          "timestamp": "2026-12-18T21:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 40.2,
+          "buzz_hz": 146,
+          "activity_level": 11,
+          "hive_weight_kg": 31.85
+        },
+        {
+          "timestamp": "2026-12-18T21:45:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 39.9,
+          "buzz_hz": 153,
+          "activity_level": 12,
+          "hive_weight_kg": 31.85
+        },
+        {
+          "timestamp": "2026-12-18T22:00:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 40.4,
+          "buzz_hz": 153,
+          "activity_level": 12,
+          "hive_weight_kg": 31.85
+        },
+        {
+          "timestamp": "2026-12-18T22:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.4,
+          "buzz_hz": 153,
+          "activity_level": 13,
+          "hive_weight_kg": 31.84
+        },
+        {
+          "timestamp": "2026-12-18T22:30:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.8,
+          "buzz_hz": 144,
+          "activity_level": 10,
+          "hive_weight_kg": 31.84
+        },
+        {
+          "timestamp": "2026-12-18T22:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 40.2,
+          "buzz_hz": 152,
+          "activity_level": 12,
+          "hive_weight_kg": 31.84
+        },
+        {
+          "timestamp": "2026-12-18T23:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 41.2,
+          "buzz_hz": 151,
+          "activity_level": 11,
+          "hive_weight_kg": 31.84
+        },
+        {
+          "timestamp": "2026-12-18T23:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.3,
+          "buzz_hz": 154,
+          "activity_level": 13,
+          "hive_weight_kg": 31.84
+        },
+        {
+          "timestamp": "2026-12-18T23:30:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 40.1,
+          "buzz_hz": 146,
+          "activity_level": 12,
+          "hive_weight_kg": 31.83
+        },
+        {
+          "timestamp": "2026-12-18T23:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 40.9,
+          "buzz_hz": 146,
+          "activity_level": 13,
+          "hive_weight_kg": 31.83
+        },
+        {
+          "timestamp": "2026-12-19T00:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.5,
+          "buzz_hz": 148,
+          "activity_level": 12,
+          "hive_weight_kg": 31.83
+        },
+        {
+          "timestamp": "2026-12-19T00:15:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 39.5,
+          "buzz_hz": 147,
+          "activity_level": 10,
+          "hive_weight_kg": 31.83
+        },
+        {
+          "timestamp": "2026-12-19T00:30:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 39.6,
+          "buzz_hz": 145,
+          "activity_level": 9,
+          "hive_weight_kg": 31.83
+        },
+        {
+          "timestamp": "2026-12-19T00:45:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 40.7,
+          "buzz_hz": 148,
+          "activity_level": 12,
+          "hive_weight_kg": 31.82
+        },
+        {
+          "timestamp": "2026-12-19T01:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.3,
+          "buzz_hz": 146,
+          "activity_level": 9,
+          "hive_weight_kg": 31.82
+        },
+        {
+          "timestamp": "2026-12-19T01:15:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 41.3,
+          "buzz_hz": 154,
+          "activity_level": 13,
+          "hive_weight_kg": 31.82
+        },
+        {
+          "timestamp": "2026-12-19T01:30:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 40.7,
+          "buzz_hz": 153,
+          "activity_level": 13,
+          "hive_weight_kg": 31.82
+        },
+        {
+          "timestamp": "2026-12-19T01:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 41.4,
+          "buzz_hz": 146,
+          "activity_level": 13,
+          "hive_weight_kg": 31.82
+        },
+        {
+          "timestamp": "2026-12-19T02:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 39.9,
+          "buzz_hz": 148,
+          "activity_level": 12,
+          "hive_weight_kg": 31.81
+        },
+        {
+          "timestamp": "2026-12-19T02:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.4,
+          "buzz_hz": 145,
+          "activity_level": 10,
+          "hive_weight_kg": 31.81
+        },
+        {
+          "timestamp": "2026-12-19T02:30:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 40.5,
+          "buzz_hz": 145,
+          "activity_level": 10,
+          "hive_weight_kg": 31.81
+        },
+        {
+          "timestamp": "2026-12-19T02:45:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 39.7,
+          "buzz_hz": 144,
+          "activity_level": 11,
+          "hive_weight_kg": 31.81
+        },
+        {
+          "timestamp": "2026-12-19T03:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.0,
+          "buzz_hz": 150,
+          "activity_level": 12,
+          "hive_weight_kg": 31.81
+        },
+        {
+          "timestamp": "2026-12-19T03:15:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 39.9,
+          "buzz_hz": 149,
+          "activity_level": 9,
+          "hive_weight_kg": 31.8
+        },
+        {
+          "timestamp": "2026-12-19T03:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 40.0,
+          "buzz_hz": 147,
+          "activity_level": 11,
+          "hive_weight_kg": 31.8
+        },
+        {
+          "timestamp": "2026-12-19T03:45:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 40.5,
+          "buzz_hz": 148,
+          "activity_level": 13,
+          "hive_weight_kg": 31.8
+        },
+        {
+          "timestamp": "2026-12-19T04:00:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 39.7,
+          "buzz_hz": 151,
+          "activity_level": 10,
+          "hive_weight_kg": 31.8
+        },
+        {
+          "timestamp": "2026-12-19T04:15:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 39.9,
+          "buzz_hz": 143,
+          "activity_level": 9,
+          "hive_weight_kg": 31.8
+        },
+        {
+          "timestamp": "2026-12-19T04:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 40.9,
+          "buzz_hz": 150,
+          "activity_level": 10,
+          "hive_weight_kg": 31.79
+        },
+        {
+          "timestamp": "2026-12-19T04:45:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 40.1,
+          "buzz_hz": 144,
+          "activity_level": 11,
+          "hive_weight_kg": 31.79
+        },
+        {
+          "timestamp": "2026-12-19T05:00:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 40.4,
+          "buzz_hz": 144,
+          "activity_level": 11,
+          "hive_weight_kg": 31.79
+        },
+        {
+          "timestamp": "2026-12-19T05:15:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 39.6,
+          "buzz_hz": 145,
+          "activity_level": 10,
+          "hive_weight_kg": 31.79
+        },
+        {
+          "timestamp": "2026-12-19T05:30:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 39.4,
+          "buzz_hz": 149,
+          "activity_level": 10,
+          "hive_weight_kg": 31.79
+        },
+        {
+          "timestamp": "2026-12-19T05:45:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 40.9,
+          "buzz_hz": 147,
+          "activity_level": 12,
+          "hive_weight_kg": 31.78
+        },
+        {
+          "timestamp": "2026-12-19T06:00:00+00:00",
+          "hive_temp_c": 24.6,
+          "sound_db": 41.4,
+          "buzz_hz": 152,
+          "activity_level": 12,
+          "hive_weight_kg": 31.78
+        }
+      ],
+      "daily_values": [
+        {
+          "date": "2026-11-29",
+          "hive_temp_c_avg": 24.5,
+          "hive_temp_c_min": 23.5,
+          "hive_temp_c_max": 25.5,
+          "sound_db_avg": 44.9,
+          "sound_db_max": 48.6,
+          "buzz_hz_avg": 162,
+          "activity_level_avg": 14,
+          "activity_level_max": 24,
+          "hive_weight_kg": 32.35
+        },
+        {
+          "date": "2026-11-30",
+          "hive_temp_c_avg": 24.7,
+          "hive_temp_c_min": 23.6,
+          "hive_temp_c_max": 25.4,
+          "sound_db_avg": 44.7,
+          "sound_db_max": 49.1,
+          "buzz_hz_avg": 164,
+          "activity_level_avg": 13,
+          "activity_level_max": 26,
+          "hive_weight_kg": 32.32
+        },
+        {
+          "date": "2026-12-01",
+          "hive_temp_c_avg": 24.8,
+          "hive_temp_c_min": 24.1,
+          "hive_temp_c_max": 25.3,
+          "sound_db_avg": 45.2,
+          "sound_db_max": 48.9,
+          "buzz_hz_avg": 165,
+          "activity_level_avg": 13,
+          "activity_level_max": 23,
+          "hive_weight_kg": 32.28
+        },
+        {
+          "date": "2026-12-02",
+          "hive_temp_c_avg": 24.8,
+          "hive_temp_c_min": 24.0,
+          "hive_temp_c_max": 25.4,
+          "sound_db_avg": 45.1,
+          "sound_db_max": 49.1,
+          "buzz_hz_avg": 166,
+          "activity_level_avg": 15,
+          "activity_level_max": 27,
+          "hive_weight_kg": 32.26
+        },
+        {
+          "date": "2026-12-03",
+          "hive_temp_c_avg": 24.8,
+          "hive_temp_c_min": 23.8,
+          "hive_temp_c_max": 25.6,
+          "sound_db_avg": 44.8,
+          "sound_db_max": 49.3,
+          "buzz_hz_avg": 162,
+          "activity_level_avg": 14,
+          "activity_level_max": 23,
+          "hive_weight_kg": 32.23
+        },
+        {
+          "date": "2026-12-04",
+          "hive_temp_c_avg": 24.7,
+          "hive_temp_c_min": 24.0,
+          "hive_temp_c_max": 25.4,
+          "sound_db_avg": 45.2,
+          "sound_db_max": 48.7,
+          "buzz_hz_avg": 165,
+          "activity_level_avg": 14,
+          "activity_level_max": 25,
+          "hive_weight_kg": 32.2
+        },
+        {
+          "date": "2026-12-05",
+          "hive_temp_c_avg": 24.7,
+          "hive_temp_c_min": 23.7,
+          "hive_temp_c_max": 25.3,
+          "sound_db_avg": 44.9,
+          "sound_db_max": 49.2,
+          "buzz_hz_avg": 165,
+          "activity_level_avg": 15,
+          "activity_level_max": 25,
+          "hive_weight_kg": 32.16
+        },
+        {
+          "date": "2026-12-06",
+          "hive_temp_c_avg": 24.8,
+          "hive_temp_c_min": 23.9,
+          "hive_temp_c_max": 25.7,
+          "sound_db_avg": 44.9,
+          "sound_db_max": 49.6,
+          "buzz_hz_avg": 168,
+          "activity_level_avg": 15,
+          "activity_level_max": 26,
+          "hive_weight_kg": 32.13
+        },
+        {
+          "date": "2026-12-07",
+          "hive_temp_c_avg": 24.8,
+          "hive_temp_c_min": 24.0,
+          "hive_temp_c_max": 25.7,
+          "sound_db_avg": 44.7,
+          "sound_db_max": 48.9,
+          "buzz_hz_avg": 168,
+          "activity_level_avg": 14,
+          "activity_level_max": 25,
+          "hive_weight_kg": 32.09
+        },
+        {
+          "date": "2026-12-08",
+          "hive_temp_c_avg": 24.5,
+          "hive_temp_c_min": 23.8,
+          "hive_temp_c_max": 25.3,
+          "sound_db_avg": 44.8,
+          "sound_db_max": 49.2,
+          "buzz_hz_avg": 161,
+          "activity_level_avg": 12,
+          "activity_level_max": 24,
+          "hive_weight_kg": 32.06
+        },
+        {
+          "date": "2026-12-09",
+          "hive_temp_c_avg": 24.7,
+          "hive_temp_c_min": 23.6,
+          "hive_temp_c_max": 25.4,
+          "sound_db_avg": 44.3,
+          "sound_db_max": 48.3,
+          "buzz_hz_avg": 164,
+          "activity_level_avg": 12,
+          "activity_level_max": 24,
+          "hive_weight_kg": 32.03
+        },
+        {
+          "date": "2026-12-10",
+          "hive_temp_c_avg": 24.4,
+          "hive_temp_c_min": 23.4,
+          "hive_temp_c_max": 25.2,
+          "sound_db_avg": 44.1,
+          "sound_db_max": 48.9,
+          "buzz_hz_avg": 159,
+          "activity_level_avg": 10,
+          "activity_level_max": 23,
+          "hive_weight_kg": 31.99
+        },
+        {
+          "date": "2026-12-11",
+          "hive_temp_c_avg": 24.3,
+          "hive_temp_c_min": 23.6,
+          "hive_temp_c_max": 25.0,
+          "sound_db_avg": 44.6,
+          "sound_db_max": 48.6,
+          "buzz_hz_avg": 163,
+          "activity_level_avg": 11,
+          "activity_level_max": 23,
+          "hive_weight_kg": 31.96
+        },
+        {
+          "date": "2026-12-12",
+          "hive_temp_c_avg": 24.4,
+          "hive_temp_c_min": 23.7,
+          "hive_temp_c_max": 25.2,
+          "sound_db_avg": 44.7,
+          "sound_db_max": 48.6,
+          "buzz_hz_avg": 164,
+          "activity_level_avg": 12,
+          "activity_level_max": 24,
+          "hive_weight_kg": 31.93
+        },
+        {
+          "date": "2026-12-13",
+          "hive_temp_c_avg": 24.2,
+          "hive_temp_c_min": 23.3,
+          "hive_temp_c_max": 25.0,
+          "sound_db_avg": 44.0,
+          "sound_db_max": 48.3,
+          "buzz_hz_avg": 157,
+          "activity_level_avg": 8,
+          "activity_level_max": 20,
+          "hive_weight_kg": 31.9
+        },
+        {
+          "date": "2026-12-14",
+          "hive_temp_c_avg": 24.3,
+          "hive_temp_c_min": 23.6,
+          "hive_temp_c_max": 25.1,
+          "sound_db_avg": 44.3,
+          "sound_db_max": 48.9,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 11,
+          "activity_level_max": 21,
+          "hive_weight_kg": 31.86
+        },
+        {
+          "date": "2026-12-15",
+          "hive_temp_c_avg": 24.2,
+          "hive_temp_c_min": 23.2,
+          "hive_temp_c_max": 25.1,
+          "sound_db_avg": 44.3,
+          "sound_db_max": 47.7,
+          "buzz_hz_avg": 157,
+          "activity_level_avg": 8,
+          "activity_level_max": 21,
+          "hive_weight_kg": 31.83
+        },
+        {
+          "date": "2026-12-16",
+          "hive_temp_c_avg": 24.4,
+          "hive_temp_c_min": 23.6,
+          "hive_temp_c_max": 25.3,
+          "sound_db_avg": 43.6,
+          "sound_db_max": 48.7,
+          "buzz_hz_avg": 159,
+          "activity_level_avg": 9,
+          "activity_level_max": 21,
+          "hive_weight_kg": 31.8
+        },
+        {
+          "date": "2026-12-17",
+          "hive_temp_c_avg": 24.4,
+          "hive_temp_c_min": 23.7,
+          "hive_temp_c_max": 25.0,
+          "sound_db_avg": 44.3,
+          "sound_db_max": 49.0,
+          "buzz_hz_avg": 164,
+          "activity_level_avg": 11,
+          "activity_level_max": 22,
+          "hive_weight_kg": 31.77
+        },
+        {
+          "date": "2026-12-18",
+          "hive_temp_c_avg": 24.4,
+          "hive_temp_c_min": 23.6,
+          "hive_temp_c_max": 25.1,
+          "sound_db_avg": 44.2,
+          "sound_db_max": 48.3,
+          "buzz_hz_avg": 164,
+          "activity_level_avg": 11,
+          "activity_level_max": 21,
+          "hive_weight_kg": 31.74
+        },
+        {
+          "date": "2026-12-19",
+          "hive_temp_c_avg": 24.6,
+          "hive_temp_c_min": 23.7,
+          "hive_temp_c_max": 25.2,
+          "sound_db_avg": 43.0,
+          "sound_db_max": 49.0,
+          "buzz_hz_avg": 162,
+          "activity_level_avg": 16,
+          "activity_level_max": 29,
+          "hive_weight_kg": 31.78
+        }
+      ]
+    },
+    {
+      "id": "hive-2",
+      "name": "Hive 2 — Orchard",
+      "location_note": "Garden orchard, sheltered from the west wind",
+      "latest": {
+        "timestamp": "2026-12-19T06:00:00+00:00",
+        "hive_temp_c": 23.8,
+        "sound_db": 39.6,
+        "buzz_hz": 146,
+        "activity_level": 8,
+        "hive_weight_kg": 29.38,
+        "status": "calm_cluster"
+      },
+      "readings_15min": [
+        {
+          "timestamp": "2026-12-18T06:15:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 41.0,
+          "buzz_hz": 147,
+          "activity_level": 10,
+          "hive_weight_kg": 29.58
+        },
+        {
+          "timestamp": "2026-12-18T06:30:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 39.4,
+          "buzz_hz": 144,
+          "activity_level": 8,
+          "hive_weight_kg": 29.58
+        },
+        {
+          "timestamp": "2026-12-18T06:45:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 39.0,
+          "buzz_hz": 145,
+          "activity_level": 7,
+          "hive_weight_kg": 29.57
+        },
+        {
+          "timestamp": "2026-12-18T07:00:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 43.8,
+          "buzz_hz": 156,
+          "activity_level": 8,
+          "hive_weight_kg": 29.57
+        },
+        {
+          "timestamp": "2026-12-18T07:15:00+00:00",
+          "hive_temp_c": 24.0,
+          "sound_db": 43.8,
+          "buzz_hz": 156,
+          "activity_level": 9,
+          "hive_weight_kg": 29.57
+        },
+        {
+          "timestamp": "2026-12-18T07:30:00+00:00",
+          "hive_temp_c": 24.0,
+          "sound_db": 43.4,
+          "buzz_hz": 156,
+          "activity_level": 8,
+          "hive_weight_kg": 29.57
+        },
+        {
+          "timestamp": "2026-12-18T07:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 44.5,
+          "buzz_hz": 160,
+          "activity_level": 11,
+          "hive_weight_kg": 29.57
+        },
+        {
+          "timestamp": "2026-12-18T08:00:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 43.6,
+          "buzz_hz": 153,
+          "activity_level": 7,
+          "hive_weight_kg": 29.56
+        },
+        {
+          "timestamp": "2026-12-18T08:15:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 44.4,
+          "buzz_hz": 161,
+          "activity_level": 10,
+          "hive_weight_kg": 29.56
+        },
+        {
+          "timestamp": "2026-12-18T08:30:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 47.4,
+          "buzz_hz": 177,
+          "activity_level": 23,
+          "hive_weight_kg": 29.56
+        },
+        {
+          "timestamp": "2026-12-18T08:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 46.8,
+          "buzz_hz": 177,
+          "activity_level": 23,
+          "hive_weight_kg": 29.56
+        },
+        {
+          "timestamp": "2026-12-18T09:00:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 45.5,
+          "buzz_hz": 167,
+          "activity_level": 21,
+          "hive_weight_kg": 29.56
+        },
+        {
+          "timestamp": "2026-12-18T09:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 46.5,
+          "buzz_hz": 171,
+          "activity_level": 24,
+          "hive_weight_kg": 29.55
+        },
+        {
+          "timestamp": "2026-12-18T09:30:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 46.5,
+          "buzz_hz": 178,
+          "activity_level": 25,
+          "hive_weight_kg": 29.55
+        },
+        {
+          "timestamp": "2026-12-18T09:45:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 47.2,
+          "buzz_hz": 174,
+          "activity_level": 24,
+          "hive_weight_kg": 29.55
+        },
+        {
+          "timestamp": "2026-12-18T10:00:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 46.5,
+          "buzz_hz": 171,
+          "activity_level": 24,
+          "hive_weight_kg": 29.55
+        },
+        {
+          "timestamp": "2026-12-18T10:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 46.1,
+          "buzz_hz": 176,
+          "activity_level": 24,
+          "hive_weight_kg": 29.54
+        },
+        {
+          "timestamp": "2026-12-18T10:30:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 47.0,
+          "buzz_hz": 172,
+          "activity_level": 22,
+          "hive_weight_kg": 29.54
+        },
+        {
+          "timestamp": "2026-12-18T10:45:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 46.1,
+          "buzz_hz": 175,
+          "activity_level": 23,
+          "hive_weight_kg": 29.54
+        },
+        {
+          "timestamp": "2026-12-18T11:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 46.0,
+          "buzz_hz": 175,
+          "activity_level": 23,
+          "hive_weight_kg": 29.54
+        },
+        {
+          "timestamp": "2026-12-18T11:15:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 47.5,
+          "buzz_hz": 180,
+          "activity_level": 26,
+          "hive_weight_kg": 29.54
+        },
+        {
+          "timestamp": "2026-12-18T11:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 47.8,
+          "buzz_hz": 180,
+          "activity_level": 26,
+          "hive_weight_kg": 29.53
+        },
+        {
+          "timestamp": "2026-12-18T11:45:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 47.2,
+          "buzz_hz": 179,
+          "activity_level": 25,
+          "hive_weight_kg": 29.53
+        },
+        {
+          "timestamp": "2026-12-18T12:00:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 47.5,
+          "buzz_hz": 177,
+          "activity_level": 24,
+          "hive_weight_kg": 29.53
+        },
+        {
+          "timestamp": "2026-12-18T12:15:00+00:00",
+          "hive_temp_c": 24.5,
+          "sound_db": 46.6,
+          "buzz_hz": 175,
+          "activity_level": 26,
+          "hive_weight_kg": 29.53
+        },
+        {
+          "timestamp": "2026-12-18T12:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 47.6,
+          "buzz_hz": 180,
+          "activity_level": 27,
+          "hive_weight_kg": 29.53
+        },
+        {
+          "timestamp": "2026-12-18T12:45:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 46.9,
+          "buzz_hz": 177,
+          "activity_level": 27,
+          "hive_weight_kg": 29.52
+        },
+        {
+          "timestamp": "2026-12-18T13:00:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 46.6,
+          "buzz_hz": 174,
+          "activity_level": 23,
+          "hive_weight_kg": 29.52
+        },
+        {
+          "timestamp": "2026-12-18T13:15:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 48.0,
+          "buzz_hz": 180,
+          "activity_level": 27,
+          "hive_weight_kg": 29.52
+        },
+        {
+          "timestamp": "2026-12-18T13:30:00+00:00",
+          "hive_temp_c": 24.4,
+          "sound_db": 47.2,
+          "buzz_hz": 178,
+          "activity_level": 27,
+          "hive_weight_kg": 29.52
+        },
+        {
+          "timestamp": "2026-12-18T13:45:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 46.1,
+          "buzz_hz": 176,
+          "activity_level": 24,
+          "hive_weight_kg": 29.52
+        },
+        {
+          "timestamp": "2026-12-18T14:00:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 47.2,
+          "buzz_hz": 172,
+          "activity_level": 23,
+          "hive_weight_kg": 29.51
+        },
+        {
+          "timestamp": "2026-12-18T14:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 46.5,
+          "buzz_hz": 172,
+          "activity_level": 26,
+          "hive_weight_kg": 29.51
+        },
+        {
+          "timestamp": "2026-12-18T14:30:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 46.0,
+          "buzz_hz": 171,
+          "activity_level": 23,
+          "hive_weight_kg": 29.51
+        },
+        {
+          "timestamp": "2026-12-18T14:45:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 46.8,
+          "buzz_hz": 171,
+          "activity_level": 23,
+          "hive_weight_kg": 29.51
+        },
+        {
+          "timestamp": "2026-12-18T15:00:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 47.0,
+          "buzz_hz": 173,
+          "activity_level": 25,
+          "hive_weight_kg": 29.51
+        },
+        {
+          "timestamp": "2026-12-18T15:15:00+00:00",
+          "hive_temp_c": 24.3,
+          "sound_db": 46.5,
+          "buzz_hz": 176,
+          "activity_level": 24,
+          "hive_weight_kg": 29.5
+        },
+        {
+          "timestamp": "2026-12-18T15:30:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 47.0,
+          "buzz_hz": 178,
+          "activity_level": 25,
+          "hive_weight_kg": 29.5
+        },
+        {
+          "timestamp": "2026-12-18T15:45:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 43.4,
+          "buzz_hz": 155,
+          "activity_level": 10,
+          "hive_weight_kg": 29.5
+        },
+        {
+          "timestamp": "2026-12-18T16:00:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 43.7,
+          "buzz_hz": 158,
+          "activity_level": 10,
+          "hive_weight_kg": 29.5
+        },
+        {
+          "timestamp": "2026-12-18T16:15:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 44.7,
+          "buzz_hz": 161,
+          "activity_level": 11,
+          "hive_weight_kg": 29.5
+        },
+        {
+          "timestamp": "2026-12-18T16:30:00+00:00",
+          "hive_temp_c": 24.2,
+          "sound_db": 44.5,
+          "buzz_hz": 157,
+          "activity_level": 10,
+          "hive_weight_kg": 29.49
+        },
+        {
+          "timestamp": "2026-12-18T16:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 43.2,
+          "buzz_hz": 156,
+          "activity_level": 10,
+          "hive_weight_kg": 29.49
+        },
+        {
+          "timestamp": "2026-12-18T17:00:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 43.4,
+          "buzz_hz": 161,
+          "activity_level": 11,
+          "hive_weight_kg": 29.49
+        },
+        {
+          "timestamp": "2026-12-18T17:15:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 40.6,
+          "buzz_hz": 150,
+          "activity_level": 12,
+          "hive_weight_kg": 29.49
+        },
+        {
+          "timestamp": "2026-12-18T17:30:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 40.7,
+          "buzz_hz": 146,
+          "activity_level": 9,
+          "hive_weight_kg": 29.49
+        },
+        {
+          "timestamp": "2026-12-18T17:45:00+00:00",
+          "hive_temp_c": 24.1,
+          "sound_db": 39.7,
+          "buzz_hz": 146,
+          "activity_level": 8,
+          "hive_weight_kg": 29.48
+        },
+        {
+          "timestamp": "2026-12-18T18:00:00+00:00",
+          "hive_temp_c": 24.0,
+          "sound_db": 40.1,
+          "buzz_hz": 145,
+          "activity_level": 8,
+          "hive_weight_kg": 29.48
+        },
+        {
+          "timestamp": "2026-12-18T18:15:00+00:00",
+          "hive_temp_c": 24.0,
+          "sound_db": 40.0,
+          "buzz_hz": 149,
+          "activity_level": 11,
+          "hive_weight_kg": 29.48
+        },
+        {
+          "timestamp": "2026-12-18T18:30:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 40.0,
+          "buzz_hz": 147,
+          "activity_level": 9,
+          "hive_weight_kg": 29.48
+        },
+        {
+          "timestamp": "2026-12-18T18:45:00+00:00",
+          "hive_temp_c": 24.0,
+          "sound_db": 39.8,
+          "buzz_hz": 146,
+          "activity_level": 11,
+          "hive_weight_kg": 29.47
+        },
+        {
+          "timestamp": "2026-12-18T19:00:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 40.4,
+          "buzz_hz": 144,
+          "activity_level": 9,
+          "hive_weight_kg": 29.47
+        },
+        {
+          "timestamp": "2026-12-18T19:15:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 40.5,
+          "buzz_hz": 146,
+          "activity_level": 10,
+          "hive_weight_kg": 29.47
+        },
+        {
+          "timestamp": "2026-12-18T19:30:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 39.5,
+          "buzz_hz": 145,
+          "activity_level": 9,
+          "hive_weight_kg": 29.47
+        },
+        {
+          "timestamp": "2026-12-18T19:45:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 40.5,
+          "buzz_hz": 151,
+          "activity_level": 11,
+          "hive_weight_kg": 29.47
+        },
+        {
+          "timestamp": "2026-12-18T20:00:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 40.0,
+          "buzz_hz": 146,
+          "activity_level": 7,
+          "hive_weight_kg": 29.46
+        },
+        {
+          "timestamp": "2026-12-18T20:15:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 40.5,
+          "buzz_hz": 148,
+          "activity_level": 8,
+          "hive_weight_kg": 29.46
+        },
+        {
+          "timestamp": "2026-12-18T20:30:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 39.8,
+          "buzz_hz": 141,
+          "activity_level": 8,
+          "hive_weight_kg": 29.46
+        },
+        {
+          "timestamp": "2026-12-18T20:45:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 39.5,
+          "buzz_hz": 140,
+          "activity_level": 7,
+          "hive_weight_kg": 29.46
+        },
+        {
+          "timestamp": "2026-12-18T21:00:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 39.6,
+          "buzz_hz": 146,
+          "activity_level": 10,
+          "hive_weight_kg": 29.46
+        },
+        {
+          "timestamp": "2026-12-18T21:15:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 39.0,
+          "buzz_hz": 146,
+          "activity_level": 7,
+          "hive_weight_kg": 29.45
+        },
+        {
+          "timestamp": "2026-12-18T21:30:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 39.4,
+          "buzz_hz": 146,
+          "activity_level": 10,
+          "hive_weight_kg": 29.45
+        },
+        {
+          "timestamp": "2026-12-18T21:45:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 40.8,
+          "buzz_hz": 147,
+          "activity_level": 10,
+          "hive_weight_kg": 29.45
+        },
+        {
+          "timestamp": "2026-12-18T22:00:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.4,
+          "buzz_hz": 146,
+          "activity_level": 8,
+          "hive_weight_kg": 29.45
+        },
+        {
+          "timestamp": "2026-12-18T22:15:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 39.8,
+          "buzz_hz": 142,
+          "activity_level": 8,
+          "hive_weight_kg": 29.45
+        },
+        {
+          "timestamp": "2026-12-18T22:30:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.7,
+          "buzz_hz": 148,
+          "activity_level": 11,
+          "hive_weight_kg": 29.44
+        },
+        {
+          "timestamp": "2026-12-18T22:45:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 41.0,
+          "buzz_hz": 148,
+          "activity_level": 10,
+          "hive_weight_kg": 29.44
+        },
+        {
+          "timestamp": "2026-12-18T23:00:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 40.3,
+          "buzz_hz": 143,
+          "activity_level": 9,
+          "hive_weight_kg": 29.44
+        },
+        {
+          "timestamp": "2026-12-18T23:15:00+00:00",
+          "hive_temp_c": 23.4,
+          "sound_db": 40.5,
+          "buzz_hz": 146,
+          "activity_level": 11,
+          "hive_weight_kg": 29.44
+        },
+        {
+          "timestamp": "2026-12-18T23:30:00+00:00",
+          "hive_temp_c": 23.4,
+          "sound_db": 39.8,
+          "buzz_hz": 143,
+          "activity_level": 8,
+          "hive_weight_kg": 29.44
+        },
+        {
+          "timestamp": "2026-12-18T23:45:00+00:00",
+          "hive_temp_c": 23.4,
+          "sound_db": 39.5,
+          "buzz_hz": 148,
+          "activity_level": 10,
+          "hive_weight_kg": 29.43
+        },
+        {
+          "timestamp": "2026-12-19T00:00:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 39.4,
+          "buzz_hz": 148,
+          "activity_level": 8,
+          "hive_weight_kg": 29.43
+        },
+        {
+          "timestamp": "2026-12-19T00:15:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.1,
+          "buzz_hz": 149,
+          "activity_level": 11,
+          "hive_weight_kg": 29.43
+        },
+        {
+          "timestamp": "2026-12-19T00:30:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.5,
+          "buzz_hz": 148,
+          "activity_level": 10,
+          "hive_weight_kg": 29.43
+        },
+        {
+          "timestamp": "2026-12-19T00:45:00+00:00",
+          "hive_temp_c": 23.4,
+          "sound_db": 40.0,
+          "buzz_hz": 143,
+          "activity_level": 7,
+          "hive_weight_kg": 29.43
+        },
+        {
+          "timestamp": "2026-12-19T01:00:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.1,
+          "buzz_hz": 144,
+          "activity_level": 8,
+          "hive_weight_kg": 29.42
+        },
+        {
+          "timestamp": "2026-12-19T01:15:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 39.5,
+          "buzz_hz": 144,
+          "activity_level": 8,
+          "hive_weight_kg": 29.42
+        },
+        {
+          "timestamp": "2026-12-19T01:30:00+00:00",
+          "hive_temp_c": 23.4,
+          "sound_db": 39.3,
+          "buzz_hz": 142,
+          "activity_level": 7,
+          "hive_weight_kg": 29.42
+        },
+        {
+          "timestamp": "2026-12-19T01:45:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 39.7,
+          "buzz_hz": 142,
+          "activity_level": 8,
+          "hive_weight_kg": 29.42
+        },
+        {
+          "timestamp": "2026-12-19T02:00:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.2,
+          "buzz_hz": 143,
+          "activity_level": 10,
+          "hive_weight_kg": 29.42
+        },
+        {
+          "timestamp": "2026-12-19T02:15:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 39.9,
+          "buzz_hz": 145,
+          "activity_level": 8,
+          "hive_weight_kg": 29.41
+        },
+        {
+          "timestamp": "2026-12-19T02:30:00+00:00",
+          "hive_temp_c": 23.4,
+          "sound_db": 39.3,
+          "buzz_hz": 145,
+          "activity_level": 8,
+          "hive_weight_kg": 29.41
+        },
+        {
+          "timestamp": "2026-12-19T02:45:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 39.3,
+          "buzz_hz": 142,
+          "activity_level": 8,
+          "hive_weight_kg": 29.41
+        },
+        {
+          "timestamp": "2026-12-19T03:00:00+00:00",
+          "hive_temp_c": 23.6,
+          "sound_db": 40.3,
+          "buzz_hz": 147,
+          "activity_level": 8,
+          "hive_weight_kg": 29.41
+        },
+        {
+          "timestamp": "2026-12-19T03:15:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 39.8,
+          "buzz_hz": 147,
+          "activity_level": 7,
+          "hive_weight_kg": 29.4
+        },
+        {
+          "timestamp": "2026-12-19T03:30:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 39.6,
+          "buzz_hz": 147,
+          "activity_level": 8,
+          "hive_weight_kg": 29.4
+        },
+        {
+          "timestamp": "2026-12-19T03:45:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 40.3,
+          "buzz_hz": 144,
+          "activity_level": 7,
+          "hive_weight_kg": 29.4
+        },
+        {
+          "timestamp": "2026-12-19T04:00:00+00:00",
+          "hive_temp_c": 23.5,
+          "sound_db": 40.7,
+          "buzz_hz": 145,
+          "activity_level": 10,
+          "hive_weight_kg": 29.4
+        },
+        {
+          "timestamp": "2026-12-19T04:15:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 39.3,
+          "buzz_hz": 144,
+          "activity_level": 8,
+          "hive_weight_kg": 29.4
+        },
+        {
+          "timestamp": "2026-12-19T04:30:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 39.6,
+          "buzz_hz": 142,
+          "activity_level": 8,
+          "hive_weight_kg": 29.39
+        },
+        {
+          "timestamp": "2026-12-19T04:45:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 40.5,
+          "buzz_hz": 150,
+          "activity_level": 10,
+          "hive_weight_kg": 29.39
+        },
+        {
+          "timestamp": "2026-12-19T05:00:00+00:00",
+          "hive_temp_c": 23.7,
+          "sound_db": 40.1,
+          "buzz_hz": 142,
+          "activity_level": 7,
+          "hive_weight_kg": 29.39
+        },
+        {
+          "timestamp": "2026-12-19T05:15:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 40.4,
+          "buzz_hz": 146,
+          "activity_level": 9,
+          "hive_weight_kg": 29.39
+        },
+        {
+          "timestamp": "2026-12-19T05:30:00+00:00",
+          "hive_temp_c": 23.9,
+          "sound_db": 39.2,
+          "buzz_hz": 145,
+          "activity_level": 9,
+          "hive_weight_kg": 29.38
+        },
+        {
+          "timestamp": "2026-12-19T05:45:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 39.8,
+          "buzz_hz": 150,
+          "activity_level": 10,
+          "hive_weight_kg": 29.38
+        },
+        {
+          "timestamp": "2026-12-19T06:00:00+00:00",
+          "hive_temp_c": 23.8,
+          "sound_db": 39.6,
+          "buzz_hz": 146,
+          "activity_level": 8,
+          "hive_weight_kg": 29.38
+        }
+      ],
+      "daily_values": [
+        {
+          "date": "2026-11-29",
+          "hive_temp_c_avg": 23.8,
+          "hive_temp_c_min": 23.0,
+          "hive_temp_c_max": 24.8,
+          "sound_db_avg": 44.6,
+          "sound_db_max": 48.4,
+          "buzz_hz_avg": 162,
+          "activity_level_avg": 11,
+          "activity_level_max": 23,
+          "hive_weight_kg": 29.95
+        },
+        {
+          "date": "2026-11-30",
+          "hive_temp_c_avg": 23.8,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.3,
+          "sound_db_avg": 43.9,
+          "sound_db_max": 49.0,
+          "buzz_hz_avg": 163,
+          "activity_level_avg": 11,
+          "activity_level_max": 22,
+          "hive_weight_kg": 29.92
+        },
+        {
+          "date": "2026-12-01",
+          "hive_temp_c_avg": 23.9,
+          "hive_temp_c_min": 23.3,
+          "hive_temp_c_max": 24.5,
+          "sound_db_avg": 44.4,
+          "sound_db_max": 48.5,
+          "buzz_hz_avg": 163,
+          "activity_level_avg": 11,
+          "activity_level_max": 23,
+          "hive_weight_kg": 29.89
+        },
+        {
+          "date": "2026-12-02",
+          "hive_temp_c_avg": 23.9,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.5,
+          "sound_db_avg": 44.4,
+          "sound_db_max": 49.0,
+          "buzz_hz_avg": 163,
+          "activity_level_avg": 13,
+          "activity_level_max": 24,
+          "hive_weight_kg": 29.85
+        },
+        {
+          "date": "2026-12-03",
+          "hive_temp_c_avg": 24.1,
+          "hive_temp_c_min": 23.4,
+          "hive_temp_c_max": 24.9,
+          "sound_db_avg": 44.9,
+          "sound_db_max": 49.7,
+          "buzz_hz_avg": 166,
+          "activity_level_avg": 14,
+          "activity_level_max": 23,
+          "hive_weight_kg": 29.82
+        },
+        {
+          "date": "2026-12-04",
+          "hive_temp_c_avg": 23.7,
+          "hive_temp_c_min": 22.7,
+          "hive_temp_c_max": 24.5,
+          "sound_db_avg": 44.7,
+          "sound_db_max": 49.3,
+          "buzz_hz_avg": 165,
+          "activity_level_avg": 12,
+          "activity_level_max": 22,
+          "hive_weight_kg": 29.79
+        },
+        {
+          "date": "2026-12-05",
+          "hive_temp_c_avg": 24.0,
+          "hive_temp_c_min": 23.2,
+          "hive_temp_c_max": 24.6,
+          "sound_db_avg": 45.2,
+          "sound_db_max": 48.8,
+          "buzz_hz_avg": 163,
+          "activity_level_avg": 13,
+          "activity_level_max": 22,
+          "hive_weight_kg": 29.76
+        },
+        {
+          "date": "2026-12-06",
+          "hive_temp_c_avg": 23.9,
+          "hive_temp_c_min": 23.3,
+          "hive_temp_c_max": 24.7,
+          "sound_db_avg": 44.4,
+          "sound_db_max": 48.7,
+          "buzz_hz_avg": 161,
+          "activity_level_avg": 11,
+          "activity_level_max": 21,
+          "hive_weight_kg": 29.72
+        },
+        {
+          "date": "2026-12-07",
+          "hive_temp_c_avg": 24.0,
+          "hive_temp_c_min": 23.0,
+          "hive_temp_c_max": 24.8,
+          "sound_db_avg": 44.9,
+          "sound_db_max": 49.0,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 12,
+          "activity_level_max": 22,
+          "hive_weight_kg": 29.69
+        },
+        {
+          "date": "2026-12-08",
+          "hive_temp_c_avg": 23.9,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.6,
+          "sound_db_avg": 43.8,
+          "sound_db_max": 48.0,
+          "buzz_hz_avg": 157,
+          "activity_level_avg": 9,
+          "activity_level_max": 19,
+          "hive_weight_kg": 29.65
+        },
+        {
+          "date": "2026-12-09",
+          "hive_temp_c_avg": 23.7,
+          "hive_temp_c_min": 22.6,
+          "hive_temp_c_max": 24.4,
+          "sound_db_avg": 44.3,
+          "sound_db_max": 48.6,
+          "buzz_hz_avg": 162,
+          "activity_level_avg": 11,
+          "activity_level_max": 20,
+          "hive_weight_kg": 29.62
+        },
+        {
+          "date": "2026-12-10",
+          "hive_temp_c_avg": 23.8,
+          "hive_temp_c_min": 23.2,
+          "hive_temp_c_max": 24.5,
+          "sound_db_avg": 44.1,
+          "sound_db_max": 48.2,
+          "buzz_hz_avg": 157,
+          "activity_level_avg": 8,
+          "activity_level_max": 18,
+          "hive_weight_kg": 29.58
+        },
+        {
+          "date": "2026-12-11",
+          "hive_temp_c_avg": 23.7,
+          "hive_temp_c_min": 22.8,
+          "hive_temp_c_max": 24.2,
+          "sound_db_avg": 43.7,
+          "sound_db_max": 47.7,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 8,
+          "activity_level_max": 18,
+          "hive_weight_kg": 29.55
+        },
+        {
+          "date": "2026-12-12",
+          "hive_temp_c_avg": 23.8,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.6,
+          "sound_db_avg": 44.0,
+          "sound_db_max": 47.6,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 8,
+          "activity_level_max": 18,
+          "hive_weight_kg": 29.51
+        },
+        {
+          "date": "2026-12-13",
+          "hive_temp_c_avg": 23.8,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.3,
+          "sound_db_avg": 43.2,
+          "sound_db_max": 47.2,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 7,
+          "activity_level_max": 17,
+          "hive_weight_kg": 29.48
+        },
+        {
+          "date": "2026-12-14",
+          "hive_temp_c_avg": 23.7,
+          "hive_temp_c_min": 22.8,
+          "hive_temp_c_max": 24.2,
+          "sound_db_avg": 43.2,
+          "sound_db_max": 47.6,
+          "buzz_hz_avg": 156,
+          "activity_level_avg": 7,
+          "activity_level_max": 18,
+          "hive_weight_kg": 29.44
+        },
+        {
+          "date": "2026-12-15",
+          "hive_temp_c_avg": 23.7,
+          "hive_temp_c_min": 22.6,
+          "hive_temp_c_max": 24.5,
+          "sound_db_avg": 43.3,
+          "sound_db_max": 47.5,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 7,
+          "activity_level_max": 17,
+          "hive_weight_kg": 29.41
+        },
+        {
+          "date": "2026-12-16",
+          "hive_temp_c_avg": 23.5,
+          "hive_temp_c_min": 22.8,
+          "hive_temp_c_max": 24.2,
+          "sound_db_avg": 43.8,
+          "sound_db_max": 47.7,
+          "buzz_hz_avg": 157,
+          "activity_level_avg": 7,
+          "activity_level_max": 17,
+          "hive_weight_kg": 29.38
+        },
+        {
+          "date": "2026-12-17",
+          "hive_temp_c_avg": 23.8,
+          "hive_temp_c_min": 23.0,
+          "hive_temp_c_max": 24.5,
+          "sound_db_avg": 44.1,
+          "sound_db_max": 48.3,
+          "buzz_hz_avg": 161,
+          "activity_level_avg": 9,
+          "activity_level_max": 20,
+          "hive_weight_kg": 29.35
+        },
+        {
+          "date": "2026-12-18",
+          "hive_temp_c_avg": 23.7,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.3,
+          "sound_db_avg": 44.1,
+          "sound_db_max": 47.9,
+          "buzz_hz_avg": 160,
+          "activity_level_avg": 9,
+          "activity_level_max": 18,
+          "hive_weight_kg": 29.31
+        },
+        {
+          "date": "2026-12-19",
+          "hive_temp_c_avg": 23.9,
+          "hive_temp_c_min": 22.9,
+          "hive_temp_c_max": 24.4,
+          "sound_db_avg": 42.5,
+          "sound_db_max": 48.6,
+          "buzz_hz_avg": 159,
+          "activity_level_avg": 14,
+          "activity_level_max": 27,
+          "hive_weight_kg": 29.38
+        }
+      ]
+    }
+  ]
+}
